@@ -1,0 +1,52 @@
+{
+  "run_fingerprint": "747a38e2c8d7efd1b73903b885d7d5ad8af45a39b0b192a1f8feabcdbe79a76f",
+  "config": {
+    "experiment_id": "exp03",
+    "model_name": "facebook/mbart-large-50-many-to-many-mmt",
+    "source_id": "id_ID",
+    "target_id": "id_ID",
+    "max_length": 40,
+    "batch_size": 4,
+    "gradient_accumulation": 8,
+    "max_epochs": 10,
+    "patience": 3,
+    "seed": 42,
+    "learning_rates": {
+      "encoder": 5e-05,
+      "decoder": 5e-05,
+      "other": 5e-05
+    },
+    "warmup_steps": 200,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "scheduler": "linear_warmup_decay",
+    "weight_decay_policy": "legacy name matching: bias and LayerNorm.weight excluded",
+    "loss_logging": "mean of batch mean losses; unrounded values persisted",
+    "data_fingerprint": "3b1e7258c9a1e81628bb3e03b2a23d2318e4c2a74b33c55df4a9ad929890f242",
+    "split_manifest_sha256": "0a2c9d0c6bf7250c5802c616719ccc1900ad97126f89a5c9f99846730fca77b7",
+    "environment": {
+      "python": "3.13.16",
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "transformers": "4.57.6",
+        "sentencepiece": "0.2.2",
+        "numpy": "2.1.3",
+        "pandas": "2.2.3",
+        "sacrebleu": "2.6.0",
+        "bert-score": "0.3.13",
+        "tokenizers": "0.22.2",
+        "huggingface-hub": "0.36.2"
+      }
+    },
+    "base_model_revision": "e30b6cb8eb0d43a0b73cab73c7676b9863223a30",
+    "tokenizer_files": {
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "special_tokens_map.json": "1daf98a95c01a96007f2ab65fed7b31641e363f2de94f82e06d948b7855ed21d",
+      "tokenizer_config.json": "05b966f95f90862239bcccfa94906325e704697684b39f9ffef82cb067d9f452"
+    }
+  },
+  "hardware": {
+    "gpu": "Tesla T4",
+    "cuda": "13.0"
+  }
+}

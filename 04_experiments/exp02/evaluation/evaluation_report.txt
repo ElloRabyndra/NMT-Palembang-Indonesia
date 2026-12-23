@@ -1,0 +1,62 @@
+=== LAPORAN EVALUASI ===
+=== NMT Bahasa Palembang–Indonesia Berbasis mBART-50 ===
+
+MODEL
+  Arsitektur   : facebook/mbart-large-50-many-to-many-mmt
+  Source lang  : id_ID (Bahasa Palembang)
+  Target lang  : id_ID (Bahasa Indonesia)
+  Num beams    : 4
+  Max length   : 79
+
+DATA UJI
+  Jumlah pasangan : 640
+
+HASIL CORPUS BLEU
+  Corpus BLEU Score : 36.3982
+  BLEU 1-gram (P1)  : 69.2924
+  BLEU 2-gram (P2)  : 46.2949
+  BLEU 3-gram (P3)  : 30.6196
+  BLEU 4-gram (P4)  : 20.2588
+  Brevity Penalty   : 0.9691
+
+SENTENCE BLEU (rata-rata per kalimat)
+  Mean   : 38.1978
+  Median : 31.9472
+  Min    : 0.0000
+  Max    : 100.0000
+
+EVALUASI KUANTITATIF — BERTSCORE (kesamaan semantik)
+  BERTScore Precision (mean) : 0.8896
+  BERTScore Recall    (mean) : 0.8847
+  BERTScore F1        (mean) : 0.8869
+  BERTScore F1        (median): 0.8857
+  BERTScore F1        (min)  : 0.7067
+  BERTScore F1        (max)  : 1.0000
+  BERTScore F1        (std dev): 0.0645
+
+INTERPRETASI
+  Terjemahan dapat dipahami hingga terjemahan yang baik
+
+  Skala Interpretasi BLEU (Google Cloud Translation Standard):
+  < 10    : Hampir tidak berguna (Almost useless)
+  10 - 19 : Sulit menangkap inti kalimat (Hard to get the gist)
+  20 - 29 : Inti kalimat jelas, tetapi terdapat kesalahan tata bahasa yang signifikan
+  30 - 40 : Terjemahan dapat dipahami hingga terjemahan yang baik
+  40 - 50 : Terjemahan berkualitas tinggi
+  50 - 60 : Terjemahan berkualitas sangat tinggi, memadai, dan lancar
+  > 60    : Kualitas sering kali lebih baik daripada penerjemah manusia
+
+
+  BERTScore F1 di atas 0.85 mengindikasikan kualitas semantik yang baik.
+  Jika BERTScore tinggi namun BLEU rendah, ini mengindikasikan terjemahan
+  secara semantik benar tetapi menggunakan padanan kata yang berbeda dari
+  referensi — konsekuensi wajar.
+
+  Untuk bahasa low-resource (Bahasa Palembang), BLEU 10-20
+  merupakan baseline yang bermakna mengingat keterbatasan
+  ukuran corpus dan kosakata yang tidak ada di mBART.
+
+FILE OUTPUT
+  04_experiments/exp02/evaluation/predictions.csv   — semua prediksi dengan sentence BLEU
+  04_experiments/exp02/evaluation/error_analysis.csv — 20 terbaik dan 20 terburuk
+  04_experiments/exp02/evaluation/evaluation_report.txt   — laporan ini

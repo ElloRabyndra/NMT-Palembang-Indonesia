@@ -1,0 +1,10 @@
+{
+  "experiment_id": "exp04",
+  "run_fingerprint": "1552069ef4c947c16a89dc1cd8b3b1d467af19e6671db94e0c1370fa1e4479f6",
+  "epochs_completed": 6,
+  "best_epoch": 3,
+  "best_validation_loss": 1.558800270780921,
+  "global_optimizer_updates": 1588,
+  "early_stopped": true,
+  "data_fingerprint": "3b1e7258c9a1e81628bb3e03b2a23d2318e4c2a74b33c55df4a9ad929890f242"
+}

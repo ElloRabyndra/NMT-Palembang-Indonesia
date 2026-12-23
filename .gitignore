@@ -1,0 +1,31 @@
+# Bobot model terlalu besar untuk GitHub (sekitar 2,3 GB per eksperimen)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+04_experiments/**/last_checkpoint/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node dan hasil build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rahasia dan konfigurasi lokal
+.env
+.env.*
+
+# File sistem operasi dan editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

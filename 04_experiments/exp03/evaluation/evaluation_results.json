@@ -1,0 +1,84 @@
+{
+  "experiment_id": "exp03",
+  "n": 640,
+  "inference_fingerprint": "bebb96c09d9faef0b5297f9168b2ab79bfc66be84e3d7bab98e8c5f2dfda3bc8",
+  "data_fingerprint": "3b1e7258c9a1e81628bb3e03b2a23d2318e4c2a74b33c55df4a9ad929890f242",
+  "test_sha256": "0263d653e0c76c58d955747c1209a1dead56aeeb59aeb384caac803fc6063046",
+  "predictions_sha256": "47f891737b21627c1e8e276e05d686e31c8950b43f622f353854e83c8e0506dc",
+  "best_epoch": 2,
+  "metrics_config": {
+    "bleu": {
+      "tokenizer": "13a",
+      "lowercase": false,
+      "smooth_method": "exp",
+      "corpus_effective_order": false,
+      "sentence_effective_order": true
+    },
+    "bertscore": {
+      "model": "bert-base-multilingual-cased",
+      "layers": 9,
+      "language": "id",
+      "idf": false,
+      "rescale_with_baseline": false,
+      "use_fast_tokenizer": false,
+      "hash": "bert-base-multilingual-cased_L9_no-idf_version=0.3.12(hug_trans=4.57.6)",
+      "batch_size": 32
+    }
+  },
+  "bleu": {
+    "corpus_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "sentence_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+    "corpus_bleu": 33.56766182761501,
+    "ngram_precisions": [
+      66.26275510204081,
+      42.32283464566929,
+      27.424065420560748,
+      17.402224614280588
+    ],
+    "brevity_penalty": 0.9869062073198444,
+    "system_length": 4704,
+    "reference_length": 4766
+  },
+  "sentence_bleu": {
+    "mean": 35.83623547138561,
+    "median": 30.213753973567677,
+    "min": 0.0,
+    "max": 100.00000000000004,
+    "sample_sd": 24.825426694520875
+  },
+  "bertscore_precision": {
+    "mean": 0.8846869468688965,
+    "median": 0.8877854943275452,
+    "min": 0.6432503461837769,
+    "max": 1.0000003576278687,
+    "sample_sd": 0.06611435115337372
+  },
+  "bertscore_recall": {
+    "mean": 0.8778537511825562,
+    "median": 0.8791568279266357,
+    "min": 0.647628903388977,
+    "max": 1.0000003576278687,
+    "sample_sd": 0.06957434862852097
+  },
+  "bertscore_f1": {
+    "mean": 0.8810485601425171,
+    "median": 0.8840463161468506,
+    "min": 0.64543217420578,
+    "max": 1.0000003576278687,
+    "sample_sd": 0.06668184697628021
+  },
+  "environment": {
+    "python": "3.13.16",
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "4.57.6",
+      "sentencepiece": "0.2.2",
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "sacrebleu": "2.6.0",
+      "bert-score": "0.3.13",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.2"
+    }
+  }
+}

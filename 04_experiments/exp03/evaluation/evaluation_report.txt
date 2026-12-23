@@ -1,0 +1,16 @@
+Experiment: exp03
+Test pairs: 640
+Test SHA256: 0263d653e0c76c58d955747c1209a1dead56aeeb59aeb384caac803fc6063046
+Data fingerprint: 3b1e7258c9a1e81628bb3e03b2a23d2318e4c2a74b33c55df4a9ad929890f242
+Best epoch: 2
+Source ID: id_ID; target ID: id_ID
+Input/output maximum length: 40 tokens; beams: 4
+Corpus BLEU: 33.568
+Mean Sentence BLEU: 35.836
+Sentence BLEU sample SD: 24.825
+Mean BERTScore F1: 0.881
+BERTScore F1 sample SD: 0.067
+BLEU signature: nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0
+BERTScore hash: bert-base-multilingual-cased_L9_no-idf_version=0.3.12(hug_trans=4.57.6)
+SD describes variation between sentences, not between training runs.
+No quality thresholds, statistical superiority claims, or bootstrap tests are applied here.

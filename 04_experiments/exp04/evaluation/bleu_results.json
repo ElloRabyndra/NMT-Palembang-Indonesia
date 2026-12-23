@@ -1,0 +1,14 @@
+{
+  "corpus_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "sentence_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+  "corpus_bleu": 34.335287709370924,
+  "ngram_precisions": [
+    68.32217663571583,
+    44.42495615134052,
+    28.498955535660997,
+    18.054532056005897
+  ],
+  "brevity_penalty": 0.9712694311249714,
+  "system_length": 4631,
+  "reference_length": 4766
+}

@@ -1,0 +1,13 @@
+Experiment: exp03
+Original training: 5120
+Augmented training: 3359
+Total training: 8479
+Validation: 640
+Test: 640
+Source ID: id_ID; target ID: id_ID
+Max length: 40 tokens (fixed configuration)
+Seed for training shuffle: 42
+Data fingerprint: 3b1e7258c9a1e81628bb3e03b2a23d2318e4c2a74b33c55df4a9ad929890f242
+Validation and test are byte-identical to the fixed original reference partitions.
+No normalized source overlap between the active partitions.
+Existing augmentations were selected by training-source membership, not generated again.

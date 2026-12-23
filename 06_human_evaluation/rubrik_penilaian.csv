@@ -1,0 +1,6 @@
+Skor,Adequacy (Keakuratan Makna),Fluency (Kelancaran/Kealamian Bahasa)
+5,Sempurna: identik 100% dengan maksud kalimat sumber,Sempurna: sangat luwes dan natural persis seperti penutur asli
+4,"Baik: makna hampir setara, tidak ada informasi penting hilang","Baik: mengalir lancar, nyaris tidak ada salah tata bahasa"
+3,Sedang: makna tersampaikan tapi ada detail kecil hilang/kurang pas,Sedang: bisa dipahami tapi terasa seperti bahasa 'terjemahan robot'
+2,Rendah: informasi penting hilang/salah fatal,Rendah: sangat kaku dan banyak salah tata bahasa
+1,Sangat Rendah: hanya menangkap <20% makna/berubah total,"Sangat Rendah: kaku, acak-acakan, tidak bisa dipahami"

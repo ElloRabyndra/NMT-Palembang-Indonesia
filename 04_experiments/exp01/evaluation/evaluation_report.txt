@@ -1,0 +1,44 @@
+=== LAPORAN EVALUASI ===
+=== NMT Bahasa Palembang–Indonesia From Scratch ===
+
+MODEL
+  Arsitektur   : facebook/mbart-large-50-many-to-many-mmt (FROM SCRATCH)
+  Checkpoint   : /kaggle/input/notebooks/ellorabyndra/05-training-mbart-kaggle-ipynb/models/best_model
+  Max Length   : 79
+
+DATA UJI
+  Path         : /kaggle/input/datasets/ellorabyndra/nmt-palembang-data/test.csv
+  Jumlah data  : 640 kalimat
+
+EVALUASI KUANTITATIF — BLEU SCORE (kesamaan leksikal)
+  Corpus BLEU  : 11.7622
+  BP (Brevity) : 0.9357
+  1-gram prec  : 52.5621
+  2-gram prec  : 19.5612
+  3-gram prec  : 7.6513
+  4-gram prec  : 3.1740
+
+SENTENCE BLEU
+  Mean   : 18.5602
+  Median : 13.9063
+  Min    : 0.0000
+  Max    : 100.0000
+
+EVALUASI KUANTITATIF — BERTSCORE (kesamaan semantik)
+  BERTScore Precision (mean) : 0.8123
+  BERTScore Recall    (mean) : 0.7981
+  BERTScore F1        (mean) : 0.8048
+  BERTScore F1        (median): 0.7973
+  BERTScore F1        (min)  : 0.6364
+  BERTScore F1        (max)  : 1.0000
+
+INTERPRETASI
+  Sulit menangkap inti kalimat (Hard to get the gist)
+
+  Skala Interpretasi BLEU (Google Cloud Translation Standard):
+  < 10    : Hampir tidak berguna (Almost useless)
+  10 - 19 : Sulit menangkap inti kalimat (Hard to get the gist)
+  20 - 29 : Inti kalimat jelas, tetapi terdapat kesalahan tata bahasa yang signifikan
+  30 - 40 : Terjemahan dapat dipahami hingga terjemahan yang baik
+  40 - 50 : Terjemahan berkualitas tinggi
+  50 - 60 : Terjemahan berkualitas sangat tinggi, memadai, dan lancar

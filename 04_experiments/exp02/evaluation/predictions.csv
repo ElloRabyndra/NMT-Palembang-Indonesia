@@ -1,0 +1,641 @@
+source,reference,prediction,sentence_bleu,bertscore_p,bertscore_r,bertscore_f1
+idak baik nyebili terus,tidak baik mencibiri orang terus,tidak baik mencebili terus,27.534765745159184,0.89419067,0.8586328,0.87605107
+"jangan kau aduk terus pindang tu, kagek ancur galo iwaknyo","jangan kamu aduk terus sayur pindang itu, nanti hancur semua ikannya","jangan kamu aduk terus pindang itu, nanti ancur semua ikannya",47.085197326451755,0.94417584,0.9380642,0.9411101
+kito ni harus nyesuaike kemampuan kito samo kebutuan kito,kita ni harus menyesuaikan kemampuan kita dengan kebutuhan kita,kita harus menyesuaikan kemampuan kita dan kebutuhan kita,37.70794596593209,0.9450861,0.9340678,0.9395446
+siapo namo embikmu,siapa nama ibumu,siapa nama ibumu,100.00000000000004,1.0,1.0,1.0
+datang-datang laju nak marah be,baru saja datang terus mau marah saja,datang-peratang lalu mau marah saja,26.654295575896295,0.78922886,0.85278046,0.81977487
+"tapi yang terang asal aman terus jangan mutus, cari-carian",tapi yang jelas asal aman terus jangan sulit dicari,"tetapi yang terang asal aman terus jangan mutus, cari-carian",27.77619034011791,0.78451794,0.8481095,0.8150752
+budak itu sejelitan bae,anak itu saling berpelotan saja,anak itu saling ejek saja,42.7287006396234,0.91747046,0.8730085,0.8946874
+dio bekakak samo aku,dia memanggil kakak padaku,dia berkelahi sama saya,15.97357760615681,0.75090265,0.74072456,0.7457789
+kito harus mbantu dio nyetop dio merokok,kita harus membantu dia menyetop dia merokok,kita harus membantu dia mencetop dia merokok,48.892302243490086,0.9376062,0.9371755,0.9373908
+dadonyo tetembus peluru,dadanya tertembus peluru,dadanya tertembus peluru,100.00000000000004,1.0000002,1.0000002,1.0000002
+kalu ngobrol pasti betolakan tula aku samo dio,jika kami berdua ngobrol pasti bertolakan terus,kalau berbincang pasti bertengkar aku sama dia,6.567274736060395,0.7346323,0.741869,0.7382329
+makan pempek belum lego kalu belum ngirup cuko,makan pempek belum lega kalau belum menghirup cuka,makan pempek belum lega kalau belum menghisap cuka,70.71067811865478,0.9597371,0.9745404,0.96708214
+sore-sore mak ini banyak klambit keliaran nyari mangso,sore-sore seperti ini banyak kelelawar berkeliaran mencari mangsa,sore-sore sekarang banyak berkelahi mencari mangsa,13.83254362586636,0.87888145,0.8190558,0.84791464
+ibok minta tolong ayuk melike pete,ibu minta tolong kakak membelikan petai cina,ibu minta tolong kakak membeli petai,45.48019047027906,0.95781356,0.9159241,0.93640065
+banyak nian paeda nyo daun kumis kucing itu,banyak sekali faedahnya daun kumis kucing itu,banyak sekali daun kumis kucing itu,51.15078115793242,0.9685532,0.8912127,0.9282748
+undangi galo wong sekampung kalu selamatan ruma gek,undangi semua orang sekampung jika selamatan rumah nanti,undangi semua orang sekampung kalau selamatan rumah nanti,50.000000000000014,0.9452915,0.9591995,0.95219475
+"lagi betunuan apo cek, alangke cak serunyo","sedang membakar apa bik, alangkah serunya","sedang bertunangan apa kak, alangkah urusannya",15.619699684601283,0.8364154,0.84536946,0.84086865
+abanyo juburan,ayahnya terserang penyakit ambeyen,ayahnya meninggal,18.393972058572114,0.80790746,0.7124219,0.75716615
+dio ni galak nyaroi kawan dewek,dia ini suka menyusahkan teman sendiri,dia suka mencorei teman sendiri,20.801195378010608,0.89840066,0.87131166,0.8846488
+gubernur jugo nak ngelibatke tukang becak sebagai tenago transportasi.,gubernur juga melibatkan tukang becak sebagai tenaga transportasi,gubernur juga akan mengelibatkan tukang becak sebagai ketua kendaraan,22.31618068926664,0.8498601,0.8997003,0.8740703
+"kalu lampu pidem, pake belor","kalau lampu mati, pake senter","kalau lampu padam, pakai berlor",17.965205598154213,0.8472117,0.8693875,0.8581564
+bandet yang malengi toko wak cik aku la ditangkep pihak bewajib,bandit yang mencuri di toko wak cik saya sudah ditangkep pihak bewajib,penjahat yang melewati toko wak cik saya sudah ditangkep pihak berwajib,53.8772222047036,0.91663253,0.9348588,0.92565596
+tukang obat keliling tu lagi ngoplos ramuannyo,tukang obat keliling itu sedang mencampur ramuannya,tukang obat keliling itu lagi membongkar ramuannya,43.47208719449914,0.8996838,0.91376436,0.9066694
+"kalu nakal gek dapet hukuman, galak dak?","kalau nakal nanti dapat hukuman, mau tidak?","kalau nakal nanti mendapat hukuman, mau tidak?",59.694917920196445,0.97636276,0.97636276,0.97636276
+ibok meli daging sekilo kemaren,ibu membeli daging satu kilo kemarin,ibu membeli daging sekilo kemarin,34.98330125272251,0.89038277,0.91073316,0.90044296
+dio tatu di tangannyo,dia terluka di tangannya,dia mempunyai luka di tangannya,23.643540225079395,0.91752785,0.91752785,0.91752785
+gawe kito waktu zaman bingen selalu idup di ingatanku,pekerjaan kita zaman dahulu selalu ada dalam ingatanku,kerja kita waktu zaman dulu selalu hidup di ingatanku,6.742555929751843,0.8640164,0.88715994,0.87543523
+alangke ancing ompol budak ini,alangkah pesing ompol anak ini,alangkah ancing ompol anak ini,42.7287006396234,0.94999546,0.9462801,0.9481342
+secupu be cukup,satu kotak saja cukup,satu kutuk saja cukup,35.35533905932737,0.90145993,0.90145993,0.90145993
+"gerobok ini la lapukan, beli be yang baru","lemari ini sudah melapuk, beli saja yang baru","lemari ini sudah penuh, beli saja yang baru",59.694917920196445,0.9630039,0.9270345,0.94467694
+sapu itu tesender di balek pintu,sapu itu tersandar di balik pintu,sapu itu terbanting di belakang pintu,19.304869754804482,0.92019546,0.92019546,0.92019546
+jeli nian awak ni nyingok uruf sekecik ini,jeli sekali kamu melihat huruf sekecil ini,jelek sekali kamu ini melihat wajah sekecil ini,16.515821590069034,0.84055376,0.8698693,0.8549603
+wong yang keno cacar dak bole keno angin,orang yang terkena penyakit cacar tidak boleh terkena angin,orang yang terkena cacar tidak boleh terkena angin,61.019504321125766,0.9657177,0.95397145,0.9598086
+disamoke bae regonyo samo rego kemarin,disamakan saja harganya dengan harga kemarin,disamakan saja harga dan harga kemarin,22.957488466614326,0.9416342,0.9253085,0.9334
+budak tu ngoco adek waktu maen urikan,anak itu meninju adik wartu bermain kejar-kejaran,anak itu menggigit adik ketika main urikan,14.535768424205482,0.7819435,0.7449011,0.762973
+uwong-uwong seneng nyingok arak-arakan artis dari jakarta,orang-orang suka melihat arak-arakan artis dari jakarta,orang-orang senang melihat arak-arakan artis dari jakarta,64.34588841607616,0.96582633,0.96582633,0.96582633
+bangkai itu la musuk,bangkai itu sudah membusuk,bangkai itu sudah musuk,59.460355750136046,0.95963025,0.9441477,0.951826
+kalu nak ngiris bawang make dampar be,kalau mau mengiris bawang memakai dampar saja,kalau mau mengiris bawang pakai dampar saja,48.892302243490086,0.92856157,0.9419173,0.93519175
+namonyo bae usaha mak ini dapet duit nasib-nasiban,namanya usaha seperti ini dapat uang untung-untungan,namanya saja usaha seperti ini mendapat uang nasib-nasiban,23.356898886410004,0.85407495,0.8478768,0.85096455
+kerapian di sini jadi penilaian,kerajian jadi penilaian di sini,kerapian di sini jadi nilai,23.643540225079395,0.84545404,0.8222068,0.83366835
+tapi ukuran setuo itu tegantung dengan kendak sewangsewang.,tapi ukuran barang itu tergantung pada keinginan masing-masing,tetapi ukuran satu itu tergantung pada kemauan masing-masing,23.356898886410004,0.89329624,0.8947722,0.8940336
+aba dang mecai batu,ayah sedang memecahi batu,ayah sedang memakai batu,35.35533905932737,0.9309529,0.86183596,0.89506215
+"jangan jogol igo, cak biaso bae nyingoknyo","jangan terlalu heran, seperti biasa saja melihatnya","jangan terlalu sering, seperti biasa saja melihatnya",59.460355750136046,0.96435666,0.94365263,0.95389235
+rumanyo rapet nian samo ruma aku,rumahnya rapat sekali dengan rumah saya,rumahnya rapi sekali sama rumahku,10.40059768900531,0.8567805,0.85519004,0.85598457
+cakmano caro-caro ngawek pempek?,bagaimana cara-cara membuat pempek?,bagaimana cara-cara membuat pempek?,100.00000000000004,1.0,1.0,1.0
+banyak nian mek ngenjuk sahang jeru sop ni,banyak sekali ibu memberi merica di dalam sop ini,banyak sekali ibu memberi sahang jeruk ini,32.66828640925501,0.87558633,0.85279214,0.8640389
+"amen kamok tepili jadi ketuo, nak bebener jangan ucak-ucak","andaikan kamu terpilih menjadi ketua, bekerja yang baik jangan asal-asalan","kalau kamu memilih jadi ketua, mau minum teh jangan berbau-baru",8.913765521398126,0.76631516,0.7945343,0.78016967
+"dari tadi adek busak-basik bae, ruponyo nak mising tapi takut ngatokenyo","dari tadi adik gelisah saja, rupanya hendak berak tapi takut menyampaikannya","dari tadi adik berpisah-pisah saja, rupanya mau berbaring tapi takut memukulinya",24.08856270485351,0.83393097,0.8624625,0.84795684
+di manola tempat nampung burukan ini,di manakah tempat menampung barang-barang bekas ini,di mana tempat menampungan sampah ini,9.042266054940777,0.9000488,0.8600344,0.87958676
+"maklumla dio kan anak bontot, jadi tumanan galak nglendot samo embiknyo","maklumlah dia kan anak bungsu, jadi biasa suka bermanja kepada ibunya","maklumlah dia anak berbohongan, jadi nusakan sering berbohongan sama ibunya",10.71174444166974,0.8120589,0.8254626,0.8187059
+tapak kakiku sakit keno paku,telapak kakiku sakit terkena paku,kaki saya sakit kena paku,12.70331870386537,0.86351836,0.8347037,0.8488666
+dio tu anak wong gerot,dia itu anak orang hebat,dia itu anak orang kaya,66.87403049764218,0.94891065,0.917966,0.9331819
+lemak meli mas 24 karat kalu dijual mase mahal,"enak membeli emas 24 karat, kalau dijual harganya stabil",enak membeli mas 24 carat kalau dijual mas mahal,12.759307794697138,0.86496913,0.8635471,0.8642575
+uji uwong dio itu sakit-sakitan kerno didukunke samo musuhnyo,kata orang dia itu sakit-sakitan karena didukunkan oleh musuhnya,kata orang dia itu sakit-sakitan karena dipukuli musuhnya,62.401954419369176,0.9480301,0.9509224,0.9494741
+"awak nak beebok samo aku payo, awak tu sebarak samo anak aku","kamu hendak memanggilku ibu, silakan, kamu itu seumuran dengan anakku","kamu mau berkelahi dengan aku, kamu itu sebarah dengan anakku",16.76478605134306,0.85426086,0.82937396,0.8416335
+mek lagi ngumepke banyu untuk muat kopi aba samo nyai,ibu lagi mendidihkan air untuk membuat kopi untuk ayah dan kakek,ibu sedang mengumpankan air untuk membuat kopi ayah dan nenek,29.377167835760567,0.8740418,0.8695967,0.8718136
+"makan harus inget pitamin, jangan asak masuk perut be","makan harus ingat gizi, jangan asal masuk perut saja","makan harus ingat vitamin, jangan asal masuk perut saja",65.80370064762461,0.9602314,0.9381844,0.9490799
+beras tu ditanak dukin ye,beras itu ditanak dulu ya,beras itu ditanak dulu ya,100.00000000000004,0.9999997,0.9999997,0.9999997
+lokasi kantor awak di mano?,lokasi kantor kamu di mana?,lokasi kantor kamu di mana?,100.00000000000004,0.99999976,0.99999976,0.99999976
+payo beimat banyak yang belum makan,ingat-ingat banyak yang belum makan,ayo berimat banyak yang belum makan,50.81327481546147,0.8267003,0.7782607,0.8017495
+jangan jongkot gek kau saro dewek,"jangan keras kepala, nanti susah sendiri",jangan memukul nanti kamu susah sendiri,16.341219448835542,0.8222495,0.84296846,0.8324801
+puasa itu hukumnya pardu,puasa itu hukumnya wajib,puasa itu hukumnya berkuah,59.460355750136046,0.8638943,0.89105964,0.87726676
+untuk negepke badanyo amar rajen nian ola raga,"untuk menegapkan badanya, amar rajin berolah raga","untuk menetapkan badannya, amar rakian sekali",12.600736402830258,0.86588025,0.81198937,0.8380694
+mak ini ari selawat citak la dituhanke ole oknum pejabat pemerenta,sekarang ini uang sudah dituhankan oleh pejabat pemerintah,sekarang ini selawat citak sudah dituhankan oleh oknum pejabat pemerintah,22.957488466614326,0.83325255,0.91318595,0.87139
+"tibo musim kemaro banyu kito galak butek, enjukla tawas supayo bening","tiba musim kemarau air kita keruh, berilah tawas agar jernih","karena musim kemarau air kita sering berbuah, berikan tawas supaya bening",23.462350320527996,0.8335557,0.8500376,0.841716
+wong itu bejelitan,orang itu berpelototan,orang itu saling ejek,31.947155212313625,0.8652281,0.8211277,0.8426013
+madaki kau nak betaruh segobongan apo katik gawe lain lagi?,tak mungkin kamu akan bertaruh menggunakan uang gobong apakah tak ada pekerjaan lain?,tidak mungkin kamu akan membuat segobongan apa tidak ada pekerjaan lain lagi?,18.61028050495244,0.85642993,0.8371438,0.84667706
+alangke senengnyo usik budak yang sedang maen,alangkah senangnya mengganggu anak yang sedang main,alangkah senangnya usik anak yang sedang main,48.892302243490086,0.92459273,0.9128728,0.9186954
+buku itu dak besampul,buku itu tidak memakai sampul,buku itu tidak bersampul,46.30777161991026,0.84328306,0.8690967,0.85599536
+jabatan tu dirangkap samo sikok wong,jabatan itu dirangkap oleh satu orang,jabatan itu dirangkap sama satu orang,37.99178428257963,0.91135216,0.91135216,0.91135216
+"kito ditega masuk ke ruang rapat, la telat katonyo","kita dilarang masuk ruang rapat, sudah terlambat katanya","kita dilihat masuk ke ruang rapat, sudah terlambat katanya",55.55238068023583,0.9344034,0.92357135,0.9289558
+la diukuri galo luas tana itu,sudah diukur semua luas tanah itu,sudah diukur semua luas tanah itu,100.00000000000004,0.99999994,0.99999994,0.99999994
+aliran listrik di dusun kamek galak mati,aliran listrik di kampung kami sering mati,aliran listrik di dusun kami sering mati,41.11336169005198,0.91867924,0.93901324,0.9287349
+mbik nganteri nyai makanan,ibu mengirimi nenek makanan,ibu menganteri nyai makanan,18.99589214128981,0.82093096,0.82093096,0.820931
+asem nian belimbing wulu ini,asam sekali belimbing wuluh ini,asam sekali belimbing kue ini,42.7287006396234,0.91443706,0.8937438,0.9039721
+pokoknyo ejoi jugo aku kagek,pokoknya pikirkan juga saya nanti,pokoknya ejek juga saya nanti,42.7287006396234,0.9383836,0.91897964,0.9285803
+ubak anggota koperasi di kantornyo,ayah anggota koperasi di kantornya,ubak anggota koperasi di kantornya,66.87403049764218,0.9098773,0.94335544,0.926314
+"baju ini tebel nian, canggung aku makenyo","baju ini tebal sekali, aku tidak enak memakainya","baju ini tebal sekali, saya tidak sengaja memakainya",48.549177170732335,0.94525796,0.94525796,0.94525796
+"wong yang jualan di sini datengnyo awan, yo?","orang yang berjualan di sini datangnya siang, ya?","orang yang berjualan di sini datangnya awan, ya?",65.80370064762461,0.95998347,0.95998347,0.95998347
+kayu itu la rapu,kayu itu telah rapuh,kayu itu sudah remuk,31.947155212313625,0.91664964,0.91664964,0.91664964
+kalu awak nak beutang harus nyerahke barang sebagai taroknyo,"kalau kamu mau berhutang, harus menyerahkan barang sebagai tahurannya",kalau kamu mau berhutang harus menjerahkan barang sebagai taruhnya,33.010083098515025,0.92693615,0.9184829,0.92269015
+dio tu anak yatim,dia itu anak yatim,dia itu anak yatim,100.00000000000004,0.99999964,0.99999964,0.99999964
+ruma yai ini jadi ampiran dulur-dulur dari dusun,rumah nenek ini menjadi tempat mampir saudara-saudara dari dusun,rumah kakek ini menjadi tempat asal saudara-saudara dari kampung,23.356898886410004,0.9232149,0.90142363,0.9121891
+payo kito nemui bu guru,"ayo, kita menenemui bu guru",ayo kita menemui bu guru,20.801195378010608,0.89172584,0.8759246,0.8837546
+iwak laut lebi bagus dari pado iwak sungi,ikan laut lebih bagus daripada ikan sungai,ikan laut lebih bagus daripada ikan sungai,100.00000000000004,1.0,1.0,1.0
+dia sangat baik karno tiap ari numpangi aku naik mobilnyo,dia sangat baik karena tiap hari numpangi saya naik mobilnya,dia sangat baik karena setiap hari menumpangi aku naik mobilnya,32.46679154750989,0.8857862,0.8740337,0.87987065
+uwong yang masati kito terus itu kanji,orang yang selalu mengawasi kita itu mata keranjang,orang yang mendekati kita terus itu jembatan,13.540372457315735,0.8442669,0.83838147,0.8413139
+kalu kau dak dak katek gawe tolong pasang meja tamu ini,kalau anda tidak ada pekerjaan tolong pasang meja tamu ini,"kalau kamu tidak tidak ada pekerjaan, tolong pasang meja tamu ini",43.66835442847811,0.92215914,0.932973,0.9275346
+dio ni galak ngecualike kawannya yang sikok tu,dia ini sering membedakan temannya yang satu itu,dia suka cualiskan temannya yang satu itu,37.68499164492418,0.84560287,0.84248483,0.844041
+gawe mak itu dak beres kalu dak diurus ole pelisi,masalah seperti itu tidak akan selesai jika tidak diurusi oleh polisi,kerja seperti itu tidak beres kalau tidak diurus oleh polisi,18.60045401920258,0.8615729,0.8676762,0.86461383
+moga bantuan ni ado manfaat bagi awak,semoga bantuan ini ada manfaat bagi kamu,semoga bantuan ini ada manfaat bagimu,64.31870218238025,0.97469914,0.97469914,0.97469914
+lum sudah lagi ditekeni ole pak camat,belum selesai sedang ditandatangani oleh pak camat,belum lagi ditandatangani oleh pak camat,45.48019047027906,0.9565715,0.9405782,0.9485074
+motor kamek didandan di bengkel,motor kami diperbaiki dibengkel,motor kami didandan di bengkel,21.3643503198117,0.80358934,0.78165716,0.7924715
+jangan dijajanke galo celeng separo duit kau tu,jangan dijajankan semua celeng separuh uang kamu itu,jangan dijanjikan semua saling uang kamu itu,24.0785655451027,0.88777554,0.81307113,0.8487827
+pacak idak awak ngeker ampera dari sini?,bisa tidak kamu meneropong ampera dari sini?,bisa tidak kamu mengerak ampera dari sini?,50.000000000000014,0.94669133,0.9464823,0.9465868
+"mulaki dari kertapati sampe plaju, dari simpang empat jakabaring sampe simpang tigo penghujung jalan yang kekanan ke arah musi duo kalu ke kiri ke tegal binangun.","mulai dari kertapati sampai plaju, dari simpang empat jakabaring sampai simpang tiga penghujung jalan yang ke kanan ke arah musi dua kalau ke kiri ke tegal binangun","mulai dari kertapati sampai plaju, dari simpang empat jakabaring sampai simpang tigo penghujung jalan yang kekanan ke arah musi dua jika ke kiri ke tegal binangun",65.90654496038762,0.93748355,0.95103484,0.9442106
+"katonyo, wong pinter pacak jugo masuk ke alam goib","kata orang, orang yang berilmu dapat juga masuk ke alam gaib","katanya, orang pintar bisa masuk ke alam gabus",15.990242196281715,0.8315182,0.7993176,0.81509995
+matonyo bakup abis nangis,matanya sembab setelah menangis,matanya bakup habis menangis,18.99589214128981,0.8340025,0.8402709,0.83712494
+mang uju lagi mikul beras di pasar,paman sedang memikul beras di pasar,paman uju sedang mengikul beras di pasar,27.77619034011791,0.89954853,0.93556017,0.917201
+kalu dipanggil aba tu gancang-gancang la nyaut,kalau dipanggil ayah itu cepat-cepatlah menjawab,kalau dipanggil ayah itu cepat-cepat sudah nyaut,41.11336169005198,0.88796926,0.88947797,0.88872296
+akui baela amen awak yang ngembek penaku,akui sajalah kalau kamu yang mengambil penaku,akui saja bila kamu yang mengambil pencuri,26.269098944241588,0.89006996,0.8633698,0.87651664
+ibok muwat tumis kul,ibu membuat tumis kubis,ibu melewat tumis ku,18.99589214128981,0.81730723,0.85535204,0.83589697
+jangan galak banta omongan wong tuo,jangan suka membantah omongan orang tua,jangan suka memberi omongan orang tua,37.99178428257963,0.95687824,0.92376065,0.94002783
+alahasil sikok masala lum suda la ditimpo ole masala lain,"alhasil, satu masalah belum selesai sudah ditimpa oleh masalah lain",alahasil satu masalah belum selesai sudah sudah ditimpo oleh masalah lain,46.92470064105599,0.93652636,0.92445326,0.9304507
+"aba aku punyo duo bini, ebokku itu bini tuonyo","ayah kandungku memiliki dua isteri, ibuku itu isteri pertamanya","ayah saya mempunyai dua istri, ibuku itu istri tuanya",17.747405280050266,0.8662448,0.8407768,0.8533208
+"jangan galak keluar malam bedandan menor, gek dikato wong kau tu ogek","jangan suka keluar pada malam hari dan berdandan berlebihan, nanti disangka orang sebagai wanita malam","jangan sering keluar malam berdandan, nanti dikata orang kamu itu marah",6.637936228852375,0.8037704,0.773996,0.78860223
+ngomong di adepan wong tuo jangan galak arut,berbicara di hadapan orang tua janganlah sembarangan,berbicara di depan orang tua jangan suka arut,15.619699684601276,0.8600974,0.85582674,0.85795677
+"pantes bae belagak nian, ruponyo turunan sultan darussalam","pantas saja tampan sekali, ternyata turunan sultan darussalam","pantas saja berlagak sekali, rupanya turunan sultan darussalam",26.084743001221455,0.87288284,0.90680975,0.88952285
+dio ngawek bakul dari bambu,dia membuat bakul dari bambu,dia membuat bakul dari bambu,100.00000000000004,1.0000001,1.0000001,1.0000001
+sakit-sakit adek masi be pegi sekola,sakit-sakit adik masih saja pergi sekolah,sakit-sakit adik masih saja pergi sekolah,100.00000000000004,0.9999999,0.9999999,0.9999999
+"dio idak bekawan lagi, lah renggang","dia sudah tidak berkawan lagi, sudah renggang","dia tidak berteman lagi, sudah renggang",39.44243648327556,0.94407535,0.9344636,0.93924487
+"dio dak pacak besewet dewek, dio mesti diseweti","dia tidak bisa memakai kain sendiri, dia harus dibantu dipakaian kainnya","dia tidak bisa memakai pakaian sendiri, dia harus disewet",43.01463832259786,0.88886666,0.8462321,0.86702555
+makan duit rakyat tu betentangan dengan kuhp,makan duit rakyat itu bertentangan dengan kuhp,makan uang rakyat itu berantah dengan kuah,15.619699684601283,0.8525953,0.8269012,0.8395517
+uratan galo tangan budak kecik itu,uratan semua tangan anak kecil itu,uratan semua tangan anak kecil itu,100.00000000000004,0.9999998,0.9999998,0.9999998
+sakitnyo idak sembu-sembu kerno dibuat samo wong serik,sakitnya tidak sembuh-sembuh karena diguna-gunai oleh orang yang iri,sakitnya tidak sembu-sembu karena dibuat oleh orang serik,14.57516139687571,0.9039379,0.8598043,0.88131887
+la diedari lum surat tu,sudah diantar belum surat itu,sudah diedari belum surat itu,42.7287006396234,0.91858935,0.91858935,0.91858935
+pempek lemak jugo dimakan,pempek gandum enak juga dimakan,pempek enak juga dimakan,49.76093899250716,0.9746332,0.9282255,0.9508635
+budak itu galak ngacau,anak itu suka menimbulkan ketidakberesan,anak itu suka mengacau,46.30777161991026,0.8595569,0.79896116,0.8281521
+dio mak ini rajin ke mesjid,dia sekarang ini sering ke mesjid,dia sekarang rajin ke masjid,19.357693493908812,0.8047397,0.7981305,0.80142146
+dio majui bonekanyo,dia memakaikan baju pada bonekanya,dia memuji bonekanya,17.799177396293473,0.76575905,0.74812263,0.75683814
+aku yang pengabisan bae,saya yang terakhir saja,sayalah yang mengabisan saja,18.99589214128981,0.7728442,0.8151945,0.79345465
+itula kalu galak ngelawan wong tuo,demikianlah akibatnya jika sering melawan orang tua,itulah kalau suka melawan orang tua,25.57539057896621,0.80599874,0.81525964,0.8106027
+ibok ngalungke adek kalung di lehernyo,ibu mengalungkan kalung di lehernya,ibu memasang kalung di leher adik,17.965205598154213,0.84000933,0.84587055,0.8429297
+duo beradek itu setudungan daun pisang,duo bersaudara itu saling menutupi kepala dengan daun pisang,dua bersaudara itu saling tuduh daun pisang,23.099966849728546,0.90282166,0.8726697,0.8874897
+wargo nyidang uwong yang munuh budak kecik,warga menyidang orang yang membunuh anak kecil,wajah menjidang orang yang mencambuk anak kecil,18.575057999133602,0.81407106,0.8450594,0.82927585
+teterabas baresan pelisi,terterabas barisan polisi,terterbas pelarian polisi,27.516060407455225,0.8607155,0.8640857,0.86239725
+di mano pawon kau ni,di mana dapur kamu,di mana pawon kamu ini,23.643540225079395,0.81123495,0.825479,0.81829494
+"supayo masala idak bekepanjangan, urusan kito abis sampe di sini bae","agar masalah tidak berkepanjangan, urusan kita selesai sampai di sini saja","supaya masalah tidak berpanjangan, urusan kita habis sampai di sini saja",34.172334076593074,0.9163008,0.9187319,0.91751474
+"sejak pagi, keluargo besak itu lagi betunjangan kandang beton yang nak robo itu",sejak pagi keluarga besar itu sedang bertunjangan pagar beton yang hampir rubuh itu,"sejak pagi, keluarga besar itu lagi bertunjangan pagar beton yang akan robo itu",29.420957081163703,0.9105728,0.9069948,0.90878034
+jangan galak ngalangi wong yang nak maju,jangan mengalangi orang yang ingin maju,jangan suka menghalangi orang yang akan maju,15.619699684601283,0.8736696,0.91588545,0.89427954
+"payo, siapo nak maen gundu","ayo, siapo yang mau main kelereng?","ayo, siapa mau main gundu",16.449759298465814,0.81917423,0.7841883,0.80129945
+adek dijeliti ibok,adik dipelototi ibu,adik membagiti ibu,34.66806371753173,0.8775157,0.87773025,0.87762296
+kerno baru di potong tanaman itu pacak rato galo,karena baru di potong tanaman itu bisa rata semua,kerno baru di potong tanaman itu bisa rata semua,86.33400213704509,0.8949528,0.9161118,0.90540874
+tukang salon itu lagi ngiculi kembang yang ado di sanggul penganten,karyawan salon itu sedang melepasi bunga yang ada di sanggul pengantin,tukang salon itu sedang mengelilingi bunga yang ada di ujung pengantin,35.08439695638686,0.8800622,0.8907741,0.88538575
+dendoan pajak tu lum pacak kamek bayar,dendaan pajak itu belum bisa kami bayar,dendaan pajak itu belum bisa kami bayar,100.00000000000004,1.0,1.0,1.0
+"sesuaila dio banyak duit, bapaknyo bandar besak","pantas saja dia punya banyak uang, bapaknya pemodal besar","sesuailah dia banyak uang, bapaknya bandar besar",29.797147054518852,0.86878145,0.8179617,0.842606
+minyak wangi aku la betenga,minyak wangi aku tinggal setengah,minyak wangi saya sudah menendang,21.3643503198117,0.82608044,0.82288396,0.8244791
+"lokak nian, lantaran bukan dikit maen neken atau maksoke kendak.","pasti, sebab bukan sedikit main paksa atau memaksakan keinginan","pantas sekali, maksud bukan sedikit buta menek atau maksikan kemauan",8.913765521398126,0.75165355,0.77711856,0.7641739
+selalu bae setentangan kalu lagi diskusi,selalu saja setentangan jika lagi berdiskusi,selalu saja saling tertantangan kalau lagi diskusi,14.535768424205482,0.75944924,0.740369,0.7497877
+maling itu diseret ke kantor desa,maling itu diseret ke kantor desa,pencuri itu pergi ke kantor desa,32.46679154750989,0.8710707,0.85498947,0.8629552
+"siapo yang tanak nasi ini, benyek nian","siapa yang memasak nasi ini, lembek sekali","siapa yang tanak nasi ini, benyek sekali",27.05411345269698,0.897845,0.87149096,0.88447165
+kabar dari tivi tadi negengke niai oi,kabar dari televisi tadi menegangkan sekali,kabar dari tv tadi menceritakan banyak omong,14.535768424205482,0.8202549,0.84463453,0.8322663
+"angkutan misal bus, ongkot, truk kudu ado surat lulus kir","angkutan misalnya bus, angkot, truk mesti ada surat lulus uji kir","angkutan misal bus, ongkot, truk, harus ada surat lulus kiri",17.474335703431752,0.82256687,0.8077408,0.8150864
+belike abang yang warnonyo kuning,belikan pewarna kue yang berwarna kuning,belikan merah yang warnanya kuning,11.51015341649912,0.8661674,0.8059058,0.8349507
+aku ngarepke nian awak pacak dateng,aku sangat mengharapkan kamu bisa datang,aku merasa malu sekali kamu bisa datang,26.269098944241588,0.85688233,0.82606125,0.84118956
+"gambaran ini awak ambul, kalu la nyampak baru ketaunan siapo yang menang","gambar ini kamu lempar ke atas, kalau sudah jatuh baru ketahuan siapa yang menang","gambar ini kamu ambul, kalau sudah jatuh baru ketahuan siapa yang menang",65.26220818377338,0.9580038,0.9178647,0.93750477
+waktu di mekah aba dan ibok naek onto,waktu di mekah ayah dan ibu naik unta,waktu di masjid ayah dan ibu sering bertengkar,25.848657697858535,0.81033015,0.82162744,0.8159397
+mak itulah aman budak dakjal,begitulah kalau anak buruk kelakuan,seperti itulah anak yang aman tidak terganggu,6.567274736060395,0.76427674,0.76980865,0.7670327
+kau ni begawe asak galak bae,kamu ini bekerja semau kamu saja,kamu ini bekerja asal suka saja,32.46679154750989,0.8255302,0.8333642,0.82942873
+antrian tu idak pacak diselo lagi,antrian itu tidak bisa disela lagi,antrian itu tidak bisa disela lagi,100.00000000000004,0.9999998,0.9999998,0.9999998
+mak ini ari saro nyari duit,sekarang susah mencari uang,sekarang susah mencari uang,100.00000000000004,1.0000001,1.0000001,1.0000001
+ngantuk nian aku dak tahan lagi,mengantuk sekali saya tidak tahan lagi,saya benar-benar tidak tahan lagi,34.98330125272251,0.85608584,0.8507378,0.85340345
+tekabul jugo niatku itu,terlaksana juga niatku itu,terkabul juga niatku itu,59.460355750136046,0.91832227,0.91832227,0.91832227
+ditegel-tegelke bae kalu nak maju,dikejam-kejamkan saja jika ingin maju,ditegel-tegelkan saja kalau mau maju,12.70331870386537,0.7956799,0.7865956,0.7911117
+kakak dang ngerantas rumput di luan,kakak lagi memotong rumput di halaman,kakak sedang berkeras rumput di halaman,32.46679154750989,0.876212,0.8811298,0.878664
+kamek belajar di meja bulet,kami belajar di meja bulat,kami belajar di meja bulet,66.87403049764218,0.968145,0.968145,0.9681451
+"awak nak mintak dibuatke apo, ngomong be","kamu itu mau minta dibuatkan apa, sampaikan saja","kamu mau minta dibuatkan apa, katanya saja",49.62644776757999,0.9197633,0.9193673,0.9195653
+barang dagangannyo diangkut ke pasar sampe bebeca-beca,barang dagangannya diangkut ke pasar sampai berbecak-becak,barang dagangannya diangkut ke pasar sampai berantakan,80.91067115702207,0.9338373,0.86260325,0.8968079
+"aba tau nian, amen selamo ini mamang tu dak perna nian nak mandike becaknyo","ayah tahu, bahwa selama ini paman tidak pernah sama sekali memandikan becaknya","ayah benar-benar tahu, bila masalah ini, paman itu tidak pernah mau mandi saja",8.549161846379198,0.8162302,0.82315683,0.81967884
+"kalu dak dituntunke ole adek itu, dak ke lokak yai aku pacak sampe ke seberang","jika tidak dituntunkan oleh adik itu, tidak mungkin kakek saya bisa sampan ke seberang","kalau tidak dituntunkan oleh adik itu, tidak mungkin kakek saya bisa sampai ke seberang",74.87402156832421,0.95226306,0.95245266,0.95235777
+la bekeleleng nyari dompet wak cin tu tapi dak temu jugo,"sudah berkeliling mencari dompet uwak cin itu, tetapi tidak dapat juga",sudah berkelahi mencari dompet wak cin itu tetapi tidak temu juga,12.738482704124504,0.87785494,0.87146497,0.8746483
+jangan dak ditengake pempek samo srikayo tu la saro muatnyo,jangan tidak dihidangkan pempek dan srikaya karna sudah susah membuatnya,jangan tidak dihadapkan pempek dan srikaya itu sudah susah membuatnya,29.84745896009822,0.91619325,0.90073264,0.90839714
+modal untuk mukak toko maenan sedang diusahoke ole laki bicik masnah,modal untuk membuka toko mainan sedang diusahakan oleh suami bibi masnah,modal untuk membuka toko mainan sedang diusahi oleh suami bibi masnah,70.16879391277372,0.9879303,0.9879303,0.9879303
+ibok meli baju warnonyo oranye,ibu membeli baju warnanya oranye,ibu membeli baju warnanya merah,66.87403049764218,0.96198916,0.94480526,0.9533198
+sapo ngelanjutke gawe ni kalu ibok dak katek,siapo melanjutkan pekerjaan ini kalau ibu sudah tiada,mengapa melanjutkan pekerjaan ini kalau ibu tidak ada waktu,44.63236137853328,0.8552247,0.88672996,0.8706925
+ruma itu bebucu lapan,rumah itu bersegi delapan,rumah itu bercabang lapan,31.947155212313625,0.86231893,0.86231893,0.86231893
+sesamo umat beagama kendaknyo saling ngurmati,sesama umat beragama seyogyanya saling menghormati,sesama umat beragama sebaiknya saling menghormati,37.99178428257963,0.92488706,0.90718853,0.9159523
+aku dak galak ngawekenyo kalu dak dienjuk upa,saya tidak mau mengerjakannya kalau tidak diberi upah,saya tidak mau mengerjakannya kalau tidak diberi upah,100.00000000000004,1.0000002,1.0000002,1.0000002
+"teserah dio cek kagek nyalon kades atau nyalon yang lain, tapikan sekarang ini masih aktip jadi kades, belum saatnyo dio jadi pengurus di jeru partai, itu namonyo ngelanggar aturan.","terserah dia cek nanti menyalon kades atau nyalon yang lain, tapi kan sekarang ini masih aktif jadi kades, belum saatnya dia jadi pengurus di dalam partai","tidak sengaja dia cek nanti menyalonkan kades atau menyalonkan yang lain, tetapi sekarang ini masih bertindak sebagai kades, belum saatnya dia menjadi pengurus di dalam partai, itu namanya melanggar peraturan",28.761107249998986,0.8836662,0.90731686,0.8953354
+serangan tu harus kito balas dengan serangan jugo,serangan itu harus kita balas dengan serangan juga,serangan itu harus kita balas dengan serangan juga,100.00000000000004,1.0000002,1.0000002,1.0000002
+payu kalu nak segancangan,ayo kalau mau saling cepat,ayo kalau mau saling denda,66.87403049764218,0.9497054,0.9497054,0.9497054
+diomungkuk ngembek duit nyampak,dia membungkuk untuk mengambil uang yang jatuh,diombongkuk mengambil uang jatuh,16.70067963244422,0.8005148,0.7983242,0.79941803
+dio lagi ngiling cabe,dia lagi menggiling cabe,dia sedang mengiling cabe,18.99589214128981,0.8296957,0.8296957,0.8296957
+bukak dulu jenelo itu,buka dulu jendela itu,buka dulu jendela itu,100.00000000000004,0.9999999,0.9999999,0.9999999
+aku ngeraso diakrabi samo mang ujuk abis ketemuan di masjid,aku merasa diakrabi sama mang ujuk semenjak bertemu di masjid,saya merasa dimarahi oleh paman ujuk setelah bertemu di masjid,17.747405280050266,0.83050156,0.8388284,0.83464426
+kucing itu lagi bunting,kucing itu sedang bunting,kucing itu sedang berbungting,59.460355750136046,0.9122162,0.9552787,0.93325096
+kamu-kamu tula yang nanggung akibatnyo,kalianlah yang menanggung akibatnya,anda-kamu itulah yang menanggung akibatnya,39.76353643835254,0.86198246,0.90397596,0.8824799
+"belum tentu, cuma yang terang, buat ngulokke hal pucuk dak katik.","belum tentu, yang jelas, untuk mendukung hal itu tidak ada","belum tentu, hanya yang terang, membuat kue hal pucuk tidak ada",16.2617017151949,0.7621045,0.82489485,0.7922575
+ambek dulu jadam di buri,ambil dahulu jadam di belakang,ambil dulu jadam di belakang,42.7287006396234,0.87411815,0.89546764,0.8846641
+nyusun buku tu beaturan dikit,menyusun buku sebaiknya beraturan,menyusun buku itu terhitung sedikit,21.3643503198117,0.82162094,0.81092656,0.81623876
+budak itu kalu make baju pasti bemerek mahal,anak itu kalau pakai baju pasti menggunakan merek yang mahal,anak itu kalau memakai baju pasti bermercak mahal,21.06976474226304,0.8676951,0.8782053,0.8729186
+idak baek galak musungke di adepan uwong,tidak baik suka membanggakan diri di depan orang,tidak baik tidak mau berbaringkan di depan orang,25.848657697858535,0.8579956,0.82769424,0.84257257
+kiro-kiro lemak dak uji awak kalu idup dari goberan reto tuju turunan?,kira-kira enak tidak menurutmu jika hidup dengan cara berfoya-foya dari harta tujuh turunan?,kira-kira enak tidak menurut kamu apa-apa kalau hidup dari goberan harta tujuh turunan?,27.379285619165262,0.8839062,0.8567622,0.8701226
+embik gawenyo ngaesi penganten,pekerjaan ibu menghiasi pengantin,ibu kerjanya mengaesi pengantin,18.99589214128981,0.87922484,0.89069027,0.8849204
+asu-asu dikit kau aman begawe,berhati-hatilah saat kamu bekerja,asal-asalan sedikit kamu aman bekerja,12.70331870386537,0.74285793,0.7117412,0.72696674
+wong cak dio memang pantang ditantang,orang seperti dia memang pantang ditantang,orang seperti dia memang berani ditantang,53.7284965911771,0.9453378,0.9453378,0.9453378
+"kerno idak katik adek, aku pengen ngangkat awak jadi adek aku, galak dak","karena tidak memiliki adik, saya ingin mengangkat kamu sebagai adik angkat, maukah kamu","karena tidak ada adik, saya ingin mengangkat kamu jadi adik saya, mau tidak",38.50322886878713,0.88560826,0.8648564,0.8751093
+mereka yang nak melok sidang paripurna hak angket tentang kasus bank century itu bermasalah apo idak?,mereka yang mau ikut sidang paripurna tentang hak angket tentang kasus bank century itu bermasalah apa tidak?,mereka yang akan ikut sidang paripurna hak angket tentang kasus bank century itu bermasalah apa tidak?,69.26989774939868,0.97525376,0.97410154,0.97467726
+dio beruma limo,dia mempunyai rumah lima,dia memiliki lemari,19.716118825581447,0.82839525,0.8298151,0.8291046
+mainan tu dirakit dewek oleh adek,mainan itu dirakit sendiri oleh adik,mainan itu dirakit sendiri oleh adik,100.00000000000004,1.0,1.0,1.0
+"tolong kau pirikke iwak delek itu dulu, kito nak muat pempek","tolong kamu pirikkan ikan gabus itu, kita akan membuat pempek","tolong kamu pirikan ikan gabus itu dulu, kita akan membuat pempek",46.59538415189962,0.9290973,0.95914054,0.9438799
+mendadak nian awak dateng ke sini,mendadak sekali kamu datang ke sini,tiba sekali kamu datang ke sini,75.98356856515926,0.9324118,0.8738438,0.9021783
+mantep jugo tegeman budak tu,mantap juga tinjuan orang itu,mantap juga membuatn anak itu,23.643540225079395,0.88547283,0.88547283,0.88547283
+kito cadang kalu dio liwat sini gek,kita hadang kalau mereka lewat sini nanti,kita tidak akan sampai kalau dia lewat sini nanti,20.164945583740657,0.8758886,0.8856498,0.88074213
+"idak usa nak ditedeng aling-alingi lagi, aku la tau galo","tidak usah ditutup-tutupi lagi, aku sudah tahu semua","tidak usah dipukul aling-alingi lagi, saya sudah tahu semua",22.957488466614326,0.8686656,0.88440704,0.8764657
+"beras tu ditaker dukin, biar pas ukurannyo","beras itu ditakar dulu, biar pas ukurannya","beras itu ditaker dulu, biar pas ukurannya",59.460355750136046,0.9837637,0.9837637,0.9837637
+la kenemenen ujan tana ni jadi becek,sudah terlalu sering hujan sehingga tanah ini menjadi becek,sudah sering hujan tanah ini jadi bercek,14.759564526951545,0.8639566,0.8634883,0.8637224
+mulut budak itu jontor keno bogem awak,mulut anak itu bengkak kena pukul kamu,mulut anak itu berjontor terkena gommu,25.57539057896621,0.7730109,0.8127422,0.79237884
+"dio la ado anak gadis, ayu pulo","dia sudah mempunyai anak gadis, cantik lagi","dia sudah ada anak gadis, ayu pula",25.848657697858535,0.8597079,0.8607217,0.8602145
+cubo sepakke dukin sandal di bawah meja tu,coba sepakkan dulu sandal di bawah meja itu,coba sepak dulu sandal di bawah meja itu,70.71067811865478,0.95884466,0.94663775,0.9527021
+"oi, mang cek nak kemano, caknyo la lamo dak kejingokan","hai, paman mau ke mana, sudah lama tidak kelihatan","wah, paman akan ke mana, sepertinya sudah lama tidak terlihat",24.08856270485351,0.87471795,0.8856214,0.8801359
+biarkela bae dio nangis,biarkan saja dia menangis,biarlah saja dia menangis,59.460355750136046,0.92348224,0.9458457,0.9345302
+umo kamek taun ini bagus nian padinyo,sawah kami tahun ini bagus sekali padinya,umo kami tahun ini bagus sekali padinya,80.91067115702207,0.93429554,0.93429554,0.9342956
+kalu nak ngandon ke ruma wong tu jangan lamo-lamo,kalau akan datang ke rumah orang itu jangan lama-lama,kalau mau menandalan ke rumah orang itu jangan lama-lama,61.04735835807847,0.9226232,0.9497173,0.93597424
+"budak kecik jangan main lading, bebahayo","anak kecil jangan bermain pisau, berbahaya","anak kecil jangan main pisau, bernyada",30.739407647563215,0.8987235,0.87797767,0.8882294
+kakek lagi ngerebanke ayam,kakek lagi memasukkan ayam ke dalam kandang,ayah sedang merendang ayam,7.545383788761362,0.8020257,0.7655135,0.7833443
+tegikan awak tadi lumayan lemak jugo,tekanan dengan kuku jempolmu tadi lumayan enak juga,membuatkan kamu tadi cukup enak juga,12.872632311973014,0.8049623,0.7398033,0.77100855
+berani nian awak nginjek sekel di pucuk sungi yang ado buayonyo,berani sekali engkau meletakkan kaki di atas sungai yang ada buayanya,berani sekali kamu menginjak kaki di atas sungai yang ada baunya,51.93071778680675,0.8893676,0.8780243,0.88365954
+duit aku dak sebanyak duit kau,uangku tidak sebanyak uang kamu,uang saya tidak sebanyak uang kamu,50.81327481546147,0.9397044,0.9397044,0.9397045
+tapi memang peran wong tuo yang paling utamo.,tetapi memang peran warga tua yang paling utama,tapi memang peran orang tua yang paling utamo,25.848657697858535,0.9307878,0.9307878,0.9307878
+wong palembang ulet-ulet galo nyari duit,orang palembang giat-giat semua mencari uang,orang palembang ulet-ulet semua mencari uang,37.99178428257963,0.9079192,0.9079192,0.9079192
+"bukan aku yang nunuke jagung untuk robi, tapi dewa","bukan saya yang membakarkan jagung untuk robi, tetapi dewa","bukan saya yang menusuk jagung untuk robi, tetapi dewa",65.80370064762461,0.9641378,0.95517445,0.9596352
+"enjuk tunjuk dukin adek kau ni, mano bacoan yang bener",ajarilah dulu adik kamu ini bacaan mana yang benar,"berilah tunjuk dulu adikmu ini, mana alasan yang benar",10.552670315936318,0.8467554,0.832066,0.8393464
+nyai aku la dak katek lagi,nenek saya sudah meninggal,nyai saya sudah tidak ada lagi,16.233395773754946,0.80507755,0.80018413,0.8026234
+bagi be tu sebungkus sewang,bagi saja tu masing-masing sebungkus,untuk saja itu sebungkus sewang,12.70331870386537,0.8530433,0.81222063,0.8321317
+dio nyingok aku sambil tesenyum,dia melihat aku sambil tersenyum,dia melihat saya sambil tersenyum,30.213753973567677,0.96516275,0.96516275,0.96516275
+"maksudku nak nempatke kucing, tapi ditempati anjing","maksud saya akan menempatkan kucing, tetapi ditempati anjing","maksud saya mau menempatkan kucing, tetapi ditempati anjing",66.06328636027612,0.9831755,0.9831755,0.9831755
+kau kagek yang mayungi dio,nanti kamu yang memayungi dia,nanti kamu yang memanggil dia,42.7287006396234,0.9364016,0.93616015,0.93628085
+undangan untk penutupan isg la dititipke samo bayu,undangan untuk penutupan isg sudah dititipkan pada bayu,undangan untk penutupan isg sudah ditipis oleh pemerintah,22.089591134157878,0.8492062,0.86498284,0.8570219
+awak numbuk kacang kealusan,kacang yang kamu tumbuk terlalu halus,kamu menunmbuk kacang kealusan,11.521590992286539,0.7604449,0.7618739,0.7611587
+kau ni jangan galak secengkauan,kamu ini jangan mau saling jangkau,kamu ini jangan suka saling ejek,32.46679154750989,0.8848994,0.8845369,0.88471806
+awak potong tampuk nyo bae manggo itu,kamu potong tangkai buahnya saja mangga itu,kamu potong tampuknya saja mangga itu,32.159351091190125,0.88313234,0.8542031,0.86842686
+ibok lagi ngawek cukit di rumah bik cik,ibu sedang membuat kue tusuk gigi di rumah bibi,ibu sedang membuat kue kukit di rumah bibi,44.12484512922978,0.9550917,0.91033256,0.93217516
+warung dio keno gusur malem tadi,warung dia terkena gusur malam tadi,warung dia terkena gusur tadi,57.89300674674101,0.9778484,0.9600047,0.9688444
+"uji ebok, belanjo nak sedekah ni ngabiske selawatcitak simpenannyo","kata ibu, belanja untuk pesta ini menghabiskan uang simpanannya","kata ibu, beranda mau sedekah ini menghilangkan selawatcitak miliknya",16.784459625186194,0.7550835,0.7652938,0.76015437
+sala sikok caro nunjukke kalu beduluran itu idak peritungan,salah satu cara menunjukkan kalau ada persaudaraan itu adalah tidak ada perhitungan,salah satu cara menunjukkan kalau berjualan itu tidak menguntungkan,34.78700554542393,0.84398174,0.8434651,0.8437233
+dasar pemales aman disuruh ecak.ecak dak nenger,memang pemalas kalau disuruh pura-pura tidak mendengar,dasar pemalasan aman disuruh kak. kak tidak mendengar,10.552670315936318,0.8013568,0.8152194,0.8082287
+ibok sedang sibuk mupuri anaknyo,ibu sedang sibuk membedaki anaknya,ibu sedang sibuk mupuri anaknya,42.7287006396234,0.90756106,0.8768184,0.89192486
+dak pacak dak setimpoan kalu samo-samo campak dari batang pinang licin mak itu,sudah pasti saling timpa jika sama-sama jatuh dari pohon pinang yang licin seperti itu,tidak bisa tidak saling timpas kalau sama-sama bergegas dari pohon pinang licin seperti itu,19.104081613647544,0.88865256,0.90109384,0.89483
+"siapo yang ngangap cenelo ini, tutupla, kagek nyamuk masuk","siapa yang membuka jendela ini, tutuplah, nanti nyamuk masuk","siapa yang memiringkan teras ini, tutuplah, nanti nyamuk masuk",63.15552371794039,0.91659594,0.9410298,0.92865217
+aba la beniat nak berwakap ke panti asuhan,ayah sudah berniat akan berwakaf ke panti asuhan,ayah sudah bermiah mau berwakap ke panti asuhan,25.848657697858535,0.89950085,0.91057384,0.9050035
+embekke wada nasi itu,ambilkan wadah nasi itu,ambillah wadah nasi itu,59.460355750136046,0.9281515,0.9281515,0.9281514
+"maap aku dak pacak ke rumah awak, karno kebarengan samo tetanggo sedekahan","maaf, saya tidak dapat datang ke rumah kamu karena bersamaan waktunya dengan tetangga mengadakan pesta","maaf saya tidak bisa ke rumah kamu, karena keterjang dan tetangga saling desak",13.346888841097723,0.8225913,0.81628084,0.8194239
+surat ini ketikan siapo,surat ini ketikan siapa,surat ini lengkap siapa,35.35533905932737,0.866958,0.8632721,0.8651111
+"cubo kalu memang nian kau betaji, lawan aku!","coba kalau kamu memang mempunyai kemampuan, lawan saya!","coba kalau memang kamu bertapahi, lawan saya!",34.13065354365521,0.87268734,0.89805835,0.885191
+rejekinyo belimpa,rezekinya berlimpah,kritiknya belimpa,0.0,0.75538814,0.72568613,0.74023926
+"katik urusan pulok wong tuonyo, madai la tau gawe anak tu sala, mase didiemke bae","orang tuanya itu tidak peduli, sudah tahu anaknya bersalah, masih saja didiamkan saja","tidak ada urusan pula orang tuanya, meskipun sudah tahu pekerjaan anak itu salah, masih diam saja",8.453268232428133,0.8069416,0.7931367,0.79997957
+dio makan katik gulainyo,dia makan tanpa ada lauknya,dia makan tidak ada gulainya,23.643540225079395,0.8770313,0.8770313,0.8770313
+mbik lagi mumbui iwak,ibu sedang membumbui ikan,ibu sedang membumii ikan,35.35533905932737,0.9259472,0.90253246,0.9140899
+"adek-beradek la sepantesnyo kalu akor, saling jago, saling bantu","kakak beradik sudah sepantasnya kalau rukun, saling menjaga, saling membantu","adik-beradah sudah sepenantasnya kalau akor, saling jago, saling bantu",10.71174444166974,0.78768325,0.80399597,0.79575604
+kates yang dibeli adek sore tu banyak yang la bonyok,pepaya yang dibeli adik sore itu banyak yang sudah lembek,kates yang dibeli adik sore itu banyak yang sudah bonyok,75.98356856515926,0.9253977,0.90778184,0.91650516
+dengen prasaan tepakso pak hasan nyawapi pelisi,dengan perasaan terpaksa pak hasan menjawpi pertanyaan polisi,dengan prasan terpaksa pak hasan nyawapi polisi,24.0785655451027,0.8981925,0.85552436,0.8763394
+budak kecik itu lum begigi,anak kecil itu belum mempunyai gigi,anak kecil itu belum menikah,54.75182535069452,0.9297265,0.87060237,0.8991936
+dio nyangking plisi nak merikso ruma kamek,dia mengajak polisi unt memeriksa rumah kami,dia menjualkan polisi untuk memperbaiki rumah kami,15.619699684601283,0.8533733,0.8462298,0.8497865
+rainyo cemong keno gulo abang waktu makan kelepon,mukanya bercak-bercak karena terkena gula merah waktu makan kelepon,wajahnya cemong terkena gula merah ketika makan kepon,19.493995755254467,0.8098774,0.75804794,0.783106
+bebesan plisi kemarin mak ini la dibebaske,hasil kejaran polisi kemarin hari ini sudah dibebaskan,besan polisi kemarin sekarang sudah dihabiskan,12.872632311973014,0.87204933,0.8623488,0.86717194
+"selagi kito mase benyawo, banyakla amal","selagi kita masih bernyawa, perbanyaklah amal","sementara kita masih bernyawa, banyaklah amal",43.47208719449914,0.9107808,0.8651979,0.8874044
+aku tebaco surat wasiat aba,aku terbaca dengan surat ayah dulu,saya terbaco surat wasiat ayah,10.40059768900531,0.82295084,0.820614,0.82178074
+dio ni galak nyambuki anaknyo,dia itu suka mencambuki anaknya,dia suka mencambuki anaknya,49.76093899250716,0.91067755,0.8966788,0.90362394
+ayuk pegi samo mek,kakak pergi dengan ibu,kakak pergi bersama ibu,35.35533905932737,0.97446495,0.97446495,0.97446495
+dio setio nunggu lakinyo,dia setia menunggu suaminya,dia masih menunggu suaminya,35.35533905932737,0.88452184,0.8602446,0.87221426
+"awak la bebini empat, mato mase jeralatan","sudah beristeri empat, mata masih jelalatan","kamu sudah mempunyai dua empat, mato masih meralatan",11.339582221952005,0.8151204,0.7894108,0.8020596
+anceman budak tadi muat adek takut,ancaman anak tadi membuat adik takut,nafkah anak tadi membuat adik takut,75.98356856515926,0.9072432,0.9302989,0.9186264
+mbik lagi ngerebus ubi,ibu sedang merebus ubi,ibu sedang merebus ubi,100.00000000000004,1.0000001,1.0000001,1.0000001
+kursi dio samo kursi aku seukiran,kursi dia dengan kursi aku seukiran,kursi dia dan kursi saya satu pikiran,14.535768424205482,0.8717363,0.8859653,0.8787932
+kau teejek dio,kamu tidak sengaja ejek dia,kamu tejek dia,17.799177396293473,0.77138954,0.7167019,0.74304086
+"idak boleh kito asal nyerang dusun tetanggo, tanpo ado alasan yang jelas","kita tidak boleh asal menyerang desa tetangga, tanpa ada alasan yang jelas","kita tidak boleh asal menyerang dusun tetangga, apalagi jika ada alasan yang jelas",48.41524713034602,0.91748226,0.9493468,0.93314254
+dio begawe di landep,dia bekerja di pengadilan negeri,dia bekerja di dalam negeri,42.7287006396234,0.89732504,0.84821063,0.87207687
+setauku lebi dari sepolo ikok transmusi tu cak dak teurus bae padahal masi baru la rusak sano sini,setahu saya lebih dari sepuluh transmusi itu seperti tidak terurus saja padahal masih baru sudah banyak bagian yang ruak,setahuku lebih dari sepola ikok transmusu itu seperti tidak terurus saja padahal masih saja sudah rusak di sini,35.149679600531954,0.85125494,0.8552012,0.85322344
+tim a ditugasi nyelesaike kamus baso palembang,tim a ditugasi menyelesaikan kamus bahasa palembang,tim a ditugasi menyelesaikan masalah kamus bambu palembang,38.260294162784476,0.8780128,0.9077549,0.8926361
+"jingokla, alangke padeknyo perias pilem itu, sekarang dio lagi ngondoki pemeran utama","lihatlah, alangkah hebatnya juru rias film itu, sekarang dia sedang membuat pemeran utama seolah gondokan","lihatlah, alangkah padeknya perias film itu, sekarang dia sedang mengadakan acara utama",36.90395327288443,0.8953061,0.8393966,0.86645037
+ruma kami galak kebanjiran kerno letaknyo di bawa,rumah kami sering terkena banjir karena letaknya di bawah,rumah kami suka kebanjiran karena letaknya di bawah,36.28241434631104,0.90146935,0.89762694,0.899544
+"ban mobilnyo kempes, jadi dak pacak bejalan","ban mobilnya kemps, jadi tidak dapat berjalan","ban mobilnya kempes, jadi tidak bisa berjalan",27.05411345269698,0.9572295,0.9572295,0.9572295
+dak usah dicocokke,tidak usah dicocokkan,tidak usah dipukul,55.03212081491043,0.89045143,0.870728,0.88047934
+"program pemerenta yang ngelemakke be dituruti ole aparat, yang nak nyaroke ditalakke be","program pemerintah yang mengenakkan saja dituruti oleh aparat, yang akan menyusahkan dibiarkan saja","program pemerintah yang menjadikan masalah saja dituruti oleh aparat, yang akan menjadikan masalah diperbaiki saja",46.892438882117254,0.8861606,0.8594911,0.87262213
+siapo yang mase tekak bakal keno ukum,siapa yang masih membantah akan dihukum,siapa yang masih terkutuk akan kena hukuman,26.269098944241588,0.8458203,0.87126565,0.85835445
+gara-gara adek nangis ibok urung pegi,"gara-gara adik menangis, ibu tidak jadi pergi",gara-gara adik menangis ibu urung pergi,24.598127518343304,0.8848915,0.8779064,0.88138515
+pemerenta lagi besiget nrotori pinggir tembokan,pemerintah sedang bergiat memberi trotoar di pinggir jalan,pemerintah sedang memfoya-foyakan uang di pinggir jalan raya,25.848657697858535,0.791134,0.85133314,0.82013035
+kalu memang kau nak cepat sampe lewat jalan pintas bae,"kalau anda buru-buru, silahkan melewati jalan pintas saja",kalau memang kamu mau cepat sampai lewat jalan pintas saja,16.784459625186194,0.83406544,0.7522172,0.79102975
+payo kito nangguk iwak di pinggir sini be,mari kita menangguk ikan di pinggir sini saja,ayo kita mencangkul ikan di pinggir sini saja,54.10822690539397,0.8679559,0.8784842,0.8731883
+adek baru meli pena di warung depan,adik baru membeli pena di warung depan,adik baru membeli pena di warung depan,100.00000000000004,1.0000001,1.0000001,1.0000001
+la ditekankenyo sejak kecik dulu,sudah ditekakanya sejak kecil dulu,sudah dipukulinya sejak kecil dulu,42.7287006396234,0.8959073,0.9144031,0.9050607
+aba misahke wong bebala,ayah memisahkan orang yang berkelahi,ayah memberantas orang berkelahi,16.37226966703825,0.8829666,0.8499507,0.86614406
+gerobok kecik ini untuk nyimpen obat-obatan,lemari kecil ini untuk menyimpan obat-obatan,lemari kecil ini untuk menyimpan obat-obatan,100.00000000000004,1.0,1.0,1.0
+dio teteluma di ranjang suda duo taun ini,dia sudah tertelentang di ranjang sudah dua tahun ini,dia tertunda di ranjang sudah dua tahun ini,62.401954419369176,0.9297832,0.9196232,0.9246753
+"kalu barang ini dak pacak dibeneri hari ini, kito imbit bae waktunyo","jika barang ini tidak bisa diperbaiki hari ini, kita perpanjang saja waktunya","kalau barang ini tidak bisa dikanari hari ini, kita imbit saja waktunya",42.50281413416977,0.8812949,0.87109184,0.87616366
+dio galak nangani anaknyo,ia suka memukul anaknya,dia suka mencanyai anaknya,18.99589214128981,0.84171623,0.8397723,0.8407431
+penganten lanang la ngucapke ijab kabul,pengantin laki-laki telah mengucapkan ijab tanda setuju,pengantin laki-laki sudah mengucapkan ijab kabul,19.43309443637607,0.936459,0.90600103,0.9209783
+kepala keamanan ngoloki anggotanyo,kepala keamanan memberi golok anggotanya,kepala keamanan memanggili anggotanya,27.534765745159184,0.8710823,0.8881039,0.87951076
+kamek pere seminggu,kami libur seminggu,kami berpisah seminggu,34.66806371753173,0.84184146,0.8896022,0.8650631
+"kalo damelan kau sudah, ke rumah aku be","kalau pekerjaan kamu sudah selesai, ke rumah saya saja","kalau kamu sudah berdalan, ke rumah saya saja",47.49549533009781,0.89663315,0.9200864,0.9082084
+kamek la biso betukang dengen pak asan itu,kami sudah biasa bertukang dengan pak asan,kami sudah biso bertukang dengan pak yang mudah itu,22.31618068926664,0.8601314,0.88178957,0.8708258
+dio galak renti mobil di tengah jalan,dia suka menghentikan mobil di tengah jalan,dia suka mengendarai mobil di tengah jalan,48.892302243490086,0.9432676,0.9432676,0.9432676
+kerno banjir dio laju ngoyok,karena banjir dia berjalan di atas air,karena mengalami banjir dia terus tertawa,15.207218222740094,0.8340177,0.8408683,0.8374289
+tolong katupke pintu itu!,tolong tutupkan pintu itu,tolong tertutupkan pintu itu,35.35533905932737,0.9092152,0.9312753,0.920113
+"barang buruk ilang digenti anyar, bolela disambut tepok tangan, uji cekmat.","barang buruk hilang diganti baru, boleh juga disambut tepuk tangan, kata cekmat","barang buruk sekali digenti anyar, boleh disambut tepuk tangan, uji cekmat",24.918622945587302,0.87348354,0.89184785,0.88257015
+banyak jugo tawanan yang lari dari penjaro waktu ado kebakaran tempo ari,cukup banyak tawanan yang melarikan diri dari penjara saat terjadi kebarakan,banyak juga orang yang lari dari perahu ketika ada kebakaran tempo hari,4.456882760699064,0.796887,0.79695916,0.7969231
+kalu dak dalak diomongi wong jangan dalak ngomongi wong,kalau tidak ingin dibicarakan orang lain jangan suka membicarakan orang,kalau tidak asal diomongi orang jangan asal bicara orang,10.729256185679601,0.79487306,0.7743093,0.7844564
+rumanyo parak kalangan,rumahnya berdekatan dengan pasar,rumahnya dekat dengan pasar,35.35533905932737,0.95403355,0.90824795,0.9305779
+"jangan mentang-mentang mereka dak tereti dengan baso kito atau sebaliknyo, laju nak ditodong la itu","jangan mentang-mentang mereka tidak mengerti bahasa kita atau sebaliknya, lalu akan ditodong","jangan menginjak-mentang mereka tidak diterima dengan siapa kita atau sebaliknya, terus mau ditodong saja",21.023693683267553,0.84126556,0.86533344,0.85312974
+"ado nian, cuma kagek kapan betakon ngapo budak teliwat digebuki, simbatnyo jangan melok ngaguki urusan wong.","iya benar, kebanyakan kita belum bertanya, dia sudah dulu menanyakan bagaimana kabar","ada benar, hanya nanti ketika berandalan mengapa anak terlewat digebuki, symbatnya jangan ikut mengganggu urusan orang",4.753622060013117,0.69169176,0.7223373,0.70668244
+"payu dak usah takok gino, terus terang kamek dak tereti.","ayo tidak usah terlalu sombong, terus terang kami tidak mengerti","ayo tidak usah takak genina, terus terang kami tidak diterima",46.92470064105599,0.8747673,0.87080383,0.87278104
+payo kau tu bedingin dukin baru mandi,ayo kamu itu mencari angin dulu baru mandi,ayo kamu berdingin dulu baru mandi,27.22230298303347,0.8066631,0.8165369,0.81157
+kalo la cinto mato jadi gelap,kalau sudah cinta mata jadi gelap,kalau sudah cantik mata menjadi gelap,19.304869754804482,0.8743121,0.8947858,0.88443047
+dak beterimo dio tu kalu nemen igo diomongi,tidak berterima dia itu jika terlalu sering dinasihati,tidak berwujud dia itu kalau terlalu sering diamongi,16.515821590069034,0.80732226,0.8281023,0.8175802
+budak-budak di kelas ngumpulka guntingan samo ibuk tea,anak-anak di kelas mengumpulkan hasil guntingan dengan ibu tea,anak-anak di kelas mengumpulkan guntingan dan air teh,32.260135189272866,0.92216873,0.9103426,0.9162175
+"kalu peraturan ini adel, dak mungkinlah rakyat nak nentang","jika peraturan ini sudah adil, tidak mungkin rakyat akan menentang","jika peraturan ini salah, tidak mungkinlah rakyat akan menentang",27.007097700389536,0.9437497,0.9236642,0.93359894
+"perampok itu betopeng, jadi aku dak pacak nyireni mukonyo",perampok itu bertopeng sehingga saya tidak bisa mengenali wajahnya,"perampok itu bertopeng, jadi saya tidak bisa melihat wajahnya",27.301208627090666,0.9442051,0.93562526,0.9398956
+tepakso kami duduk empet-empetan,terpaksa kami duduk berimpit-impitan,terpaksa kami duduk saling empetan,39.76353643835254,0.88928425,0.84839416,0.8683581
+sapo bae galak ngangkuti pasir asak bayarannyo besak,siapa saja mau mengangkuti pasir asal upahnya besar,mengapa saja suka mengangkuti pasir asal bayarannya besar,23.356898886410004,0.8602574,0.88439256,0.8721581
+sebelum bepisa kito besalaman dukin,sebelum berpisah kita bersalaman dulu,sebelum berpisah kita besalaman dulu,42.7287006396234,0.95577097,0.9434552,0.94957316
+ne kito ni la yang sala. madaki budak ditalakke maen motor di jalan umum.,nah kita inilah yang salah. tidak mungkin anak dibiarkan main motor di jalan umum,nah kita ini sudah yang salah. tidak mungkin anak dihentikan main motor di jalan umum,56.81096832337496,0.9420703,0.9420703,0.9420703
+banyak daun basa keno embun,banyak daun basah kena embun,banyak daun basah terkena embun,42.7287006396234,0.91279787,0.92977065,0.92120606
+disekopi dukin bae tana tu mangko muda diratoke,"disekopi dulu saja tanah itu, biar mudah dirakan",disekopi dulu saja tanah itu supaya mudah diratai,47.750342648354646,0.9219086,0.8816161,0.90131223
+"kalu ngomong tu serius, jangan selalu ucak-ucak","kalau ngomong itu yang serius, jangan selalu main-main","kalau berbicara serius, jangan selalu berlagak-lagak",32.66828640925501,0.7898648,0.81913626,0.80423427
+"alangka nemen, tangan kanan megang pempek tangan kiri bepegang bolu","serakah sekali, tangan kanan memegang pempek tangan kiri memegang kue","karena terlalu lama, tangan kanan berpegangan pempek tangan kiri berpegangan kue",22.03359678996932,0.8076016,0.85881245,0.8324202
+apo untungnyo kamok tegem dari tadi?,apa untungnya kalian bertinjuan dari tadi,apa untungnya kamu tergores dari tadi?,18.575057999133602,0.8179114,0.80066526,0.8091965
+pedal sepedanyo pata karno ditumbur wong tadi,pedal sepedanya patah karena ditumbur orang tadi,pedal sepedanya patah karena ditumbur orang tadi,100.00000000000004,1.0,1.0,1.0
+ngapo bibir awak jadi temonyong cak ini,mengapa bibir kamu menjadi temonyong seperti ini,mengapa bibirmu menjadi terlonyong seperti ini,16.341219448835542,0.92893195,0.92621195,0.9275699
+jerang banyu itu sampe umup,masak air itu sampai mendidih,jerang air itu sampai tenggelam,39.76353643835254,0.86569995,0.86569995,0.86569995
+idak diketaui di mano dio,tidak diketahui di mana dia,tidak diketaui di mana dia,42.7287006396234,0.8334977,0.893193,0.8623134
+"poto siapo yang begitar ini, rasonyo aku kenal","foto siapa yang memegang gitar ini, rasanya saya kenal","kata siapa yang bergetar ini, rasanya saya kenal",45.93613320783059,0.8756247,0.87348497,0.8745535
+setau-taunyo tubuk masi tau awak tula,setahu-tahunya aku masih tahu kamu itulah,semua tahu-tahunya tidak masih tahu kamu saja,24.446151121745054,0.8287388,0.821208,0.82495624
+iwak belanak lemaknyo digoreng kering-kering,ikan belanak enaknya digoreng kering,ikan belanak enaknya digoreng kering-kering,66.87403049764218,0.91938734,0.96434474,0.94132954
+budak itu lagi bekaco,anak itu sedang berkaca,anak itu sedang berkelahi,59.460355750136046,0.9084192,0.9330219,0.9205562
+aku tabek nian kalu dengen pak kades itu,aku sangat menghormati pak kades itu,saya tabek sekali kalu dengan pak kades itu,20.556680845025987,0.7807349,0.7839246,0.7823265
+piring itu sengajo digompalke untuk ciri hasnyo,piring itu sengaja digompalkan sebagai ciri khasnyo,piring itu sengaja dipukulkan untuk sifatnya,25.57539057896621,0.8697748,0.8609247,0.8653271
+koceng kamek bewanci belang tigo,kucing kami berciri belang tiga,kocer kami berwanci belang tigo,12.70331870386537,0.7562785,0.7845638,0.77016157
+"seasat-asatnyo banyu sungi musi, masi pacak ngidupi wong se-pelembang anget","sekering-keringnya air sungai usi, masih dapat menghidupi warga se-palembang","seasat-asatnya air sungai musi, masih bisa menghidupi orang semua palembang panas",10.127993013562818,0.8075891,0.7966237,0.80206895
+ngapo kaget aku dateng,mengapa terkejut saya datang,mengapa saya terlambat datang,21.02241038134286,0.90373063,0.90373063,0.90373063
+wong itu baru metu dari obak,orang itu baru keluar dari penjara,orang itu baru keluar dari rumah,75.98356856515926,0.95997655,0.9372128,0.9484581
+aku nak ngembek air wuduk dukin,aku mau mengambil air wudlu dulu,saya mau mengambil air wuduk dulu,32.46679154750989,0.89822984,0.90167284,0.89994806
+awas gek kau dicakar kucing itu,awas nanti kamu dicakar kucing itu,awas nanti kamu dicakar kucing itu,100.00000000000004,1.0,1.0,1.0
+alangke penunyo laci awak,alangkah penuhnyo laci kamu,alangkah panjangnya pisau kamu,18.99589214128981,0.85824645,0.8597296,0.85898733
+siapola yang nembang tadi,siapalah yang menyanyi tadi,siapa yang nembang tadi,18.99589214128981,0.85464483,0.8439732,0.84927547
+mangcik mawak bua tangan untuk kamek,paman membawa oleh-oleh untuk kami,paman membawa barang tangan untuk kami,22.957488466614326,0.9006256,0.8499227,0.87453985
+alangke susahnyo nyinakke budak kecik ini,alangkah susahnya menjinakkan anak kecil ini,alangkah susahnya menjinakkan anak kecil ini,100.00000000000004,1.0,1.0,1.0
+"bersi nian ruma ni, ringkesan siapo?","bersih sekali rumah ini, siapa yang memberesinya?","bersih sekali rumah ini, terkenal siapa?",49.62644776757999,0.9332353,0.884083,0.9079945
+ado injekan bebek di garang,ada injakan kaki bebek di teras,ada injekan bebek di garang,19.357693493908812,0.8776553,0.8776553,0.8776553
+baru beduit dikit la betingka,baru beruang sedikit sudah bertingkah,baru saja memakaiduit sedikit sudah bertingkah,32.46679154750989,0.87869495,0.88608676,0.8823754
+"waktu naik aji, ibok samo aba begambar dengen unto","waktu naik haji, ibu dan bapak berfoto dengan unta","waktu naik hakim, ibu dan ayah bergambar dengan unta",22.957488466614326,0.89273965,0.87370986,0.88312227
+"cubo kau galak medake bungkusan ini, gek kuenjuk duwit","jika saja kamu mau membuka bungkusan ini, nanti saya beri uang","coba kamu suka memakai bungkusan ini, nanti saya beri uang",53.8772222047036,0.8931228,0.9063576,0.89969146
+alangke cerobo budak tu,alangkah ceroboh anak itu,alangkah cerobo anak itu,35.35533905932737,0.9736012,0.9619349,0.9677329
+kalu kesakitan adek galak nyerit-nyerit,kalau terasa sakit adik suka menjerit-jerit,kalau sakit adik sering nyerit-nyerit,19.357693493908812,0.819051,0.77852726,0.7982752
+uwong-uwong gotong-royong nimbun jalan yang rusak,orang-orang bergotong-royong menimbun jalan yang rusak,orang-orang gotong-royong memperbaiki jalan yang rusak,32.46679154750989,0.9104341,0.91174257,0.9110879
+"mentang awak yang mayar, laju nyuru-nyuru basing samo pelayan","mentang-mentang kamu yang membayar, terus menyuruh-nyuruh sesukamu pada pembantu","bentang kamu yang membayar, lalu menjulur-julur pegawai",26.924761780320413,0.8419924,0.7922851,0.81638277
+mek bekeyakinan kalu aba pacak nyelesaike gawe itu,ibu berkeyakinan bahwa ayah dapat menyelesaikan pekerjaan itu,ibu bersikeras kalau ayah bisa menyelesaikan pekerjaan itu,23.356898886410004,0.88720447,0.89624465,0.8917016
+beret bekas tatunyo masih kenjingokan sampe mak ini ari,goresan bekas lukanya masih kelihatan sampai sekarang,bengkak bekas lukanya masih terlihat sampai sekarang ini,25.848657697858535,0.8905494,0.8819019,0.88620454
+dio mau dateng kalu dijemput,dia mau datang kalau dijemput,dia mau datang kalau dijemput,100.00000000000004,1.0,1.0,1.0
+kalu nak ngadoke acara besak bagusnyo berpanitia,jika ingin mengadakan acara besar sebaiknya ada panitianya,kalau akan mengadakan acara besar bagusnya berpanitia,21.191828141393902,0.7840096,0.7935581,0.78875494
+ado toko sepatu baru di sini.,ada toko sepatu di sini,ada toko sepatu baru di sini,37.99178428257963,0.91374826,0.9341756,0.92384905
+ati-ati kalu make pekakas peca,hati-hati memakai barang pecah belah,hati-hati kalau memakai barang-barang rusak,12.70331870386537,0.8455575,0.85977274,0.8526059
+aku la rungau nian,aku sudah lama tidak tidur,aku sudah pelit sekali,24.880469496253564,0.824929,0.8336701,0.8292765
+pacak kito taoni yang tejadi di gedung dpr ri jakarta sano liwat tayangan tipi,bisa kita ketahui yang terjadi di gedung dpr-ri jakarta sana lewat tayangan televisi,bisa kita ketahui yang terjadi di gedung dpr ri jakarta lewat tayangan tv,53.44445934790545,0.9597493,0.9362615,0.9478599
+tokak di lurung ruma kamek nyaroke nian,lubang di korong rumah kami menyusahkan sekali,tokak di sudut rumah kami nyaroke sekali,15.619699684601283,0.86870265,0.85691226,0.86276716
+buatla kue lapan jam seadonan bae,buatlah kue delapan jam seadonan saja,buatlah kue lapan waktu saling tawar saja,14.535768424205482,0.8256543,0.8238687,0.8247605
+aba meli pasir duo gerobak,ayah membeli pasir dua gerobak,ayah membeli pasir dua lemari,66.87403049764218,0.9339104,0.9339104,0.9339104
+berapo umur aba kau tu?,berapa umur ayah kamu itu?,berapa umur ayahmu itu?,24.736929544091932,0.98006356,0.98006356,0.98006356
+"jangan ngeraupke muko kawanmu bae, aku jugo","jangan mencucikan muka teman kamu saja, aku juga","jangan meraupkan muka temanmu saja, saya juga",12.256200970377108,0.91182506,0.9010469,0.9064039
+dio nandu kawannyo waktu belatih pramuka,dia menandu kawannya saat berlatih pramuka,dia menanda temannya ketika berlatih pramuka,17.965205598154213,0.93833375,0.92570937,0.9319788
+"ruponyo lemak jugo, ye, kalu masak betungku","ternyata enak juga, ya, jika masak bertungku","rupanya enak juga, ya, kalau masak memakai tungku",41.11336169005198,0.86036897,0.8515678,0.85594577
+kito masak maksuba make bakar,kita membuat kue maksuba menggunakan kayu api,kita masak maksuba memakai bakar,8.515289178380433,0.85855186,0.8407836,0.8495748
+warung makan banyak tebar di sekitar tempat itu,warung makan banyak betebaran di sekitar tempat itu,warung makan banyak terbar di sekitar tempat itu,50.000000000000014,0.95263493,0.93505347,0.9437623
+celetukkan dio nyakitke nian,ucapan dia menyakitkan sekali,lemparkan dia nyakit sekali,18.99589214128981,0.7621721,0.75548756,0.75881517
+dio nasehati anaknya sampe bebui,dia menasihati anaknya sampai berbuih,dia menasihati anaknya sampai berbui,66.87403049764218,0.97597575,0.9597627,0.96780133
+tana ini warisan dari piut kito,tanah ini warisan dari orang tuanya buyut kita,tanah ini warisan dari ketua kita,38.49815007763549,0.9234841,0.8590115,0.8900818
+kito bae yang nyegak dio dukin,kita saja yang menggertak dia duluan,kita saja yang mencegat dia dulu,32.46679154750989,0.89604473,0.89604473,0.89604473
+galak apo idak ye dio ngecikke suaro tipi tu?,mau tidak ya dia mengecilkan suara tipi itu?,mau apa tidak ya dia mengerikan suara tv itu?,21.36435031981171,0.91631556,0.91638815,0.91635185
+"oi mak kayo betakok-an nian make alat stum segalo macem, siang ari pulok, hasilnyo apo?","oi seperti kaya kesombongan sekali memakai alat berat segala macam, siang hari lagi, hasilnya apa?","wah kaya berantakan sekali menggunakan alat stum segala macam, siang hari juga, hasilnya apa?",36.33698188270101,0.88804317,0.88994765,0.8889944
+anaknyo mak ini jadi juaro di pasar 16 ilir,anaknya sekarang menjadi jagoan di pasar 16 ilir,anaknya sekarang jadi juara di pasar 16 ilir,41.11336169005198,0.92691696,0.90289783,0.91474974
+piring beling,piring kaca,piring berlubang,49.99999999999999,0.8143276,0.86821693,0.8404093
+sarap itu buangan kamek,sampah itu hasil pembuangan kami,sampah itu buangan kami,27.534765745159184,0.8940642,0.856561,0.8749109
+"kalu bersin tutup idung tu, kagek pirusnyo nyebar ke mano-mano","kalau sedang bersin hidungnya ditutup, nanti virusnya menyebar ke mana-mana","kalau bersin tutup hidung itu, nanti pirusnya menyebar ke mana-mana",19.081654556856684,0.8992709,0.9064744,0.90285826
+ninggalnyo dio diratapi banyak wong,meninggalnya dia diratapi banyak orang,meninggalnya dia diratapi banyak orang,100.00000000000004,0.9999997,0.9999997,0.9999997
+dio balik nyingok musunyo besak tinggi,dia berbalik ke belakang karena takut melihat musuhnya berbadan besar dan tinggi,dia pulang melihat musunya besar tinggi,4.222794013898957,0.7765248,0.72653985,0.7507012
+kalu muat galak meletus,kalau membuat pempek dos suka meletus,kalau membuat kue sering meletus,19.357693493908812,0.85618085,0.81102455,0.8329912
+pak rokok yang dibeli kemaren jangan dibuang,bungkus rokok yang dibeli kemaren jangan dibuang,pak rokok yang dibeli kemarin jangan dilempar,26.269098944241588,0.90196824,0.8784593,0.8900586
+coboke kalu galak,cobakan kalau mau,cobokan kalau mau,55.03212081491043,0.8813291,0.9122229,0.89650995
+wong tuo nggelisake kerno awak dak ngomong,orang tua merasa gelisah sebab kamu tidak ngomong,orang tua menggilaskan karena kamu tidak berbicara,16.10230726602675,0.8394426,0.8485358,0.8439647
+rumanyo parak sinila,rumahnya dekat sinilah,rumahnya dekat sini saja,31.947155212313625,0.9292309,0.9292309,0.9292309
+budak itu nyelonong bae,anak itu tiba-tiba muncul,anak itu mensolong saja,31.947155212313625,0.796463,0.8013779,0.79891294
+kalu tenda pengantin tu pacak disewo di kertapati bae,kalau tenda pengantin itu bisa disewa di kertapati saja,jika tenda pengantin itu bisa disewa di kertapati saja,86.33400213704509,0.96639174,0.9553443,0.9608363
+sambil mangga tu jadike sewada be kan cuman dikit,sambal mangga itu jadikan sewadah saja,sambil mangga itu jadikan sewada saja kan kuman sedikit,19.070828081828378,0.85235214,0.8925779,0.87200135
+"teselik wak dolah ngeser posisi duduknyo, tejingok dio tetarik dengan ide mang toha.","terlihat wak dolah menggeser posisi duduknya, terlihat dia tertarik dengan ide mang toha","tersentuh wak dolah mengeser posisi duduknya, kelihatan dia tertarik dengan ide mang toha",48.41524713034602,0.88558304,0.92026937,0.9025931
+piso itu tebuat dari bajo,pisau itu terbuat dari baja,pisau itu terbuat dari bambu,66.87403049764218,0.94779646,0.9699067,0.95872414
+paling idak itu biso ngurangi kesempatan mereka nak ngerokok banyak-banyak.,paling tidak itu bisa mengurangi kesemptan mereka mau merokok banyak-banyak,paling tidak biso memurangi kesempatan mereka mau merokok banyak-banyak,31.76215203205584,0.88057315,0.8602493,0.8702926
+batang jambu itu bebua lebet,pohon jambu itu berbuah lebat,pohon jambu itu bercabang lebat,42.7287006396234,0.9390433,0.9390433,0.9390433
+ati-ati jangan dimakan makanan becacing tu,"hati-hati, jangan dimakan makanan mengandung cacing itu",hati-hati jangan dimakan makanan bercacing itu,24.598127518343304,0.90431356,0.89227164,0.89825225
+upacara tu disaksike oleh gubernur,upacara itu disaksikan oleh gubernur,upacara itu disaksikan oleh gubernur,100.00000000000004,1.0000001,1.0000001,1.0000001
+"banyu teh aba teaduk adek, jadi dedegnyo tekambang galo","air teh ayah teraduk adik, endapan daun tehnya terapung lagi","air teh ayah terjatuh adik, jadi hatinya terkambang semua",17.771669724375847,0.81660223,0.80594426,0.8112383
+kacang tana yang digongseng pacak dialusi make pekakas listrik,kacang tanah yang disangrai dapat dihalusi dengan menggunakan alat listrik,kacang tanah yang digongseng bisa dialus menggunakan alat listrik,26.70867978449923,0.8980282,0.9021505,0.9000846
+dio nangisi kematian ibunyo,dia menangisi kematian ibunya,dia menerima kematian ibunya,35.35533905932737,0.93761927,0.91192913,0.92459583
+aku tecitak limo ikok,saya tercetak lima buah,saya tercitak lima buah,35.35533905932737,0.92817456,0.92817456,0.92817456
+cerito jaman bingen ado buayo jadi-jadian,cerita zaman dahulu kala ada buaya jadi-jadian,cerita tentang zaman dahulu ada tugas-tugasan,16.341219448835542,0.8363502,0.81473327,0.82540023
+bioskop itu la dipadeti wong dari tadi,bioskop itu sudah dipadati orang dari tadi,bioskop itu sudah dipadeti orang dari tadi,41.11336169005198,0.97900796,0.97900796,0.97900796
+kue itu lemaknyo dimakan diceceli bae,kue itu enaknya dimakan dengan diceceli saja,kue itu enaknya dimakan diceceli saja,51.15078115793242,0.9509227,0.9363267,0.9435682
+kato wong tuo beyi tu harus dibedong supayo sekelnyo dak bengkok,"kata orang tua, bayi itu harus dibungkus supaya kakinya tidak bengkok",kata orang tua saja itu harus dipukul supaya kakinya tidak berngkok,24.341782966551502,0.91756415,0.89633,0.9068228
+dio mungkukke badannyo supayo dak tejingok oleh wong,dia membungkukkan badannya supaya tidak kelihatan oleh orang,dia menggortakkan badannya supaya tidak terlihat orang,24.0785655451027,0.89739555,0.8681242,0.8825172
+dio la biaso negor perbuatan anaknyo yang keliru,ia sudah biasa mencela perbuatan anaknya yang keliru,dia sudah biasa menegur perbuatan anaknya yang keliru,41.11336169005198,0.9648161,0.9648161,0.9648161
+tiap maghrib adek ditugaske ngebang di mesjid,tiap maghrib adik ditugasi menyuarakan azan di masjid,setiap maghrib adik ditugaskan di masjid,16.449759298465814,0.8069603,0.7515953,0.77829444
+"kito ini meski lain suku, agama, warno kulit, dan sebagainyo tetepla beduluran","kita ini meskipun berbeda suku, agama, warna kulit, dan sebagainya tetaplah bersaudara","kita ini meskipun berbeda suku, agama, warna kulit, dan sebagainya tetaplah bersaudara",100.00000000000004,1.0,1.0,1.0
+aba melok arak penganten,ayah ikut mengarak pengantin,ayah ikut arak pengantin,35.35533905932737,0.89935386,0.88772655,0.8935024
+kalu dio yang nyelaske dak ngerti aku,jika dia yang menjelaskan saya tidak mengerti,kalau dia yang menyelaske tidak mengerti saya,19.64073254502565,0.7980665,0.8529935,0.8246164
+biar sembuh koreng tu disalep bae,biar sembuh koreng itu disalep saja,biar sembuh koreng itu disalep saja,100.00000000000004,1.0000001,1.0000001,1.0000001
+cangkir ini beburik biru,cangkir ini bermotif bercak biru,cangkir teh bebiruk berwarna biru,12.70331870386537,0.82755363,0.7990911,0.8130734
+paktor umurla yang medake kito,faktor umurlah ygmembedakan kita,faktor umurlah yang penting bagi kita,17.965205598154213,0.8176253,0.7517885,0.78332597
+dadakan cak ini mangko muda aku ngurutnyo,dadakan seperti ini agar mudah saya mengurutnya,dadakan seperti ini supaya saya mudah mengurutnya,29.071536848410968,0.96972334,0.96972334,0.96972334
+"mak ini kami la bepondok di gandus, diaturi mampir","sekarang kami sudah menempati rumah di gandus, dipersilakan mampir","saat ini kami sudah berpondok di gandus, diaturi menjemput",19.64073254502565,0.8292981,0.818086,0.8236539
+kamek manggang engkak ketan dengan open,kami membakar kue engkak ketan dengan oven,kami membang engkak ketan dengan terbuka,27.48254571080018,0.8793942,0.824926,0.85128975
+kami lembur setenga ari bae,kami lembur setengah hari saja,kami lembur setengah hari saja,100.00000000000004,1.0,1.0,1.0
+siapo yang kau cari,siapa yang kamu cari,siapa yang kamu cari,100.00000000000004,0.9999999,0.9999999,0.9999999
+kito tunggu be pengakuan dio wong,kita tunggu saja pengakuan orang itu,kita tunggu saja pengakuan dia orang,53.7284965911771,0.9437076,0.9438456,0.9437766
+la rengko nian aku di ujung bulan cak ini,sudah habis sama sekali uangku di akhir bulan seperti ini,sudah sering sekali saya di ujung bulan seperti ini,18.88588859215946,0.85487354,0.8256327,0.8399987
+"alangke leletnyo kauni, pacak kasep kitoni","alangkah lambatnya engkau ini, bisa terlambat kita","alangkah lelahnya kamu ini, bisakah kita casap",13.134549472120788,0.8282602,0.8218676,0.82505155
+"kito pegi ke ruma mang cek besikil bae, kan idak jau","kita pergi ke rumah paman berjalan kaki saja, kan tidak jauh","kita pergi ke rumah paman bersikil saja, kan tidak jauh",64.07117598241614,0.91838145,0.94103277,0.9295692
+payo kito nyeragamke jadwal,mari kita menyeragamkan jadwal,ayo kita menyusun jadwal,18.99589214128981,0.82970417,0.8030783,0.81617415
+tanganku luko keno ledosan minyak panas,tanganku luka terkena percikan minyak panas,tanganku terluka terkena ledusan minyak panas,19.304869754804482,0.8984367,0.89118683,0.89479715
+bulan puaso banyak jualan dawet,bulan puasa banyak jualan cendol,bulan puasa banyak berjualan dawet,39.76353643835254,0.8413859,0.85069424,0.84601444
+dio make kaco mato karno lagi bintitan,dia memakai kaca mata karena sedang bintitan,dia memakai kaca mata karena sedang menjepit,80.91067115702207,0.9322833,0.92244875,0.92734
+ole anaknyo nggerakke semangat idupnyo,oleh anaknyo membangkitkan semangat hidupnya,oleh anaknya menggerakkan semangat hidupnya,23.643540225079395,0.9334066,0.91945016,0.9263758
+belum saatnyo dio jadi pengurus di jeru partai.,belum saatnya dia jadi pengurus di dalam partai,belum waktunya dia menjadi pengurus di dalam partai,38.260294162784476,0.97261107,0.97261107,0.972611
+segigitan be kito,saling gigit saja kita,segigitan saja kita,39.43223765116288,0.8495732,0.8488348,0.8492038
+dicolet siapo sambel ini,dicolek siapa sambal ini,dicolet siapa sambel ini,18.99589214128981,0.87226295,0.87226295,0.87226295
+mak ini ari lagi musim maen bandilan,sekarang ini sedang musim bermain bandulan,sekarang sedang musim main bandilan,19.357693493908812,0.920213,0.90937245,0.9147606
+ayuk nganter nyai pegi ke pasar,kakak mengantar nenek pergi ke pasar,kakak mengantar nenek pergi ke pasar,100.00000000000004,1.0000002,1.0000002,1.0000002
+la kucobo negelke ati tapi masi dak biso,sudah kucoba mengejamkan hati tapi tetap tidak bisa,sudah kucoba menegelkan hati tetapi masih tidak bisa,16.515821590069034,0.9438543,0.9289532,0.93634444
+dio nudukke nyai di kursi,dia mendudukkan nenek di kursi,dia menuduhkan nenek di kursi,42.7287006396234,0.9092647,0.9146905,0.9119695
+aba mintak adek nyampoke rambutnyo,ayah meminta adek untuk memberi shampo ke rambutnya,ayah minta adik mencampokan rambutnya,6.971729121692201,0.79688543,0.7990787,0.79798055
+bates ruma kami dengen rumanyo iyola batang jambu,batas rumah kami dan rumahnya adalah pohon jambu,kelelahan rumah kami dengan rumahnya adalah batang jambu,16.515821590069034,0.85827506,0.91759515,0.88694435
+"supayo gawe kito cepet sudahnyo, buat dulu bae acinyo","supaya cepat selesai pekerjaan kita, buat dulu adukan semennya","supaya kerja kita cepat selesai, buat dulu saja acinya",21.36435031981171,0.87014043,0.8554236,0.8627193
+"payo, adeng-adeng bae jangan cak keiyoan nian","ayo, pelan-pelan, saja jangan seperti sangat serius","ayo, adeng-adeng saja jangan seperti terlalu serius",23.87517132417732,0.89682853,0.89715177,0.89699006
+denget lagi layang-layang ini nak diragangi,sebentar lagi layang-layang ini akan dibuat rangka,sebentar lagi layang-layang ini akan diragi,64.31870218238025,0.9345548,0.9213207,0.92789054
+te atau okinawa-te merupoke seni bela diri asli setempat yang sudah berabad-abad.,te atau okinawa-te merupakan seni bela diri asli setempat yang sudah berabad-abad,te atau okinawa-te menumpahkan seni bela diri asli setempat yang sudah berabad-abad,73.48889200874659,0.92287415,0.9469925,0.9347778
+perhatike apo yang nak ibok omongke dengan kamu,perhatikan apa yang akan ibu katakan pada kalian,perhatikan apa yang akan ibu katakan kepada kamu,68.037493331712,0.94277436,0.9257419,0.9341805
+jaman mak ini rego barang naek dak bebates,zaman sekarang semua harga naik tanpa ada batasnya,zaman sekarang harga barang naik tidak berbahan,13.540372457315735,0.84875643,0.851638,0.8501949
+aku seguru dengan jeki cen,saya satu guru dengan jacky chan,saya satu guru dengan jeki cen,50.81327481546147,0.849291,0.86945474,0.85925466
+ruma tu la pasat baji dibelinyo,rumah itu sudah pasti dibelinya,rumah itu sudah pasat jawa dibelinya,32.46679154750989,0.8599413,0.9187887,0.88839155
+karet itu tebel nian laju teunyut ole aku,karet itu sangat tebal karenanya tidak terunyut oleh saya,karet itu tebal sekali terus ternyaut oleh saya,14.57516139687571,0.8934708,0.8733985,0.8833206
+dio diejeki budak itu,dia diolok-olok anak itu,dia dipukuli anak itu,35.35533905932737,0.8147192,0.7848778,0.7995202
+alangke banyak umbel adek,alangkah banyak ingus adik,alangkah banyak umbel adik,35.35533905932737,0.92867494,0.92867494,0.92867494
+kamek nak meli jalur di dusun,kami akan membeli perahu jalur di desa,kami akan membeli jalan di dusun,27.48254571080018,0.91679853,0.89579165,0.90617335
+dio tu galak penesan dengan kamek,dia suka berolok-olok dengan kami,dia suka berpisah dengan kami,30.213753973567677,0.87756735,0.79964167,0.83679426
+kalu lagi musimnyo banyak nian wong bejualan cempedak,kalau lagi musimnya banyak sekali orang berjualan cempedak,kalau lagi musimnya banyak sekali orang berjualan cempedak,100.00000000000004,1.0000001,1.0000001,1.0000001
+ati-ati ngawak cuko tu jangan sampe bececeran,hati-hati membawa cuka itu jangan sampai berceceran,hati-hati membawa cuka itu jangan sampai berceceran,100.00000000000004,1.0,1.0,1.0
+ayuk aku yang benamo neli laher betepatan dengen dibangunnyo jembatan ampira,kakak perempuan saya yang bernama neli lahir bertepatan dengan dibangunnya jembatan ampira,kakak saya yang bekerja di sini membuat jembatan ampira,10.216854986541973,0.84231323,0.79025745,0.8154554
+"dio dateng teahir, jadi dak melok bepoto samo-samo kito","dia datang terakhir, jadi tidak ikut berfoto bersama-sama dengan kita","dia datang terhalangi, jadi tidak ikut bersantah sama-sama kita",29.377167835760567,0.84382343,0.8671255,0.8553158
+dio nak sorok aku dengen duet,dia pingin menyuap aku dengan uang,dia akan memanggilku dengan sebutan uang,10.682175159905853,0.7778878,0.76062834,0.7691612
+bukan aku yang nelesi lapan jam itu,bukan saya yang menghabisi lapan jam itu,bukan saya yang menelesi lapan jam itu,41.11336169005198,0.94582295,0.9266343,0.9361303
+paku itu tetancep di tapak tangannyo,paku itu tertancap di telapak tangannya,paku itu tertancap di telapak tangannya,100.00000000000004,0.9999998,0.9999998,0.9999998
+kamek arani berengo budak nakal yang idak perna mambu banyu itu,kami menjuluki lalat hijau anak yang nakal yang tidak pernah mandi itu,kami arani memeluk anak nakal yang tidak pernah membangi air itu,24.640511033537816,0.84820414,0.861655,0.8548767
+kau masi kecik gino kalu nak tau urusan wong tuo,kamu masih terlalu muda untuk tahu urusan orang dewasa,kamu masih kecil kalau mau tahu urusan orang tua,22.31618068926664,0.8616136,0.887657,0.8744414
+"dak usa belebihan igo begawe ni, sewajaran bae","tidak usah terlalu berlebihan jika bekerja, sewajarnya saja","tidak usah berlebihan sering bekerja ini, sewajaran saja",12.549310621989482,0.8871633,0.8793985,0.8832639
+aku tetep megang janjiku idak nak bebala lagi,aku tetap menjalankan janjiku tidak akan berkelahi lagi,aku tetap memegang janjiku tidak mau bertengkar lagi,16.515821590069034,0.90762806,0.9046166,0.9061198
+penutur cerito perawan di sarang berandalan bukan yai bek,penutur cerita perawan di sarang berandalan bukan kakek bek,penutur cerita perawan di sarang berandalan bukan kakek,88.24969025845958,0.9830003,0.9573935,0.970028
+gambar siapo tepajang di situ,gambar siapa terpajang di situ,foto siapa terpajang di situ,66.87403049764218,0.935882,0.935882,0.935882
+dio ruguk 18 ilir,dia kelompok masyarakat dalam wilayah 18 ilir,dia bergegas 18 ilir,16.70067963244422,0.7408967,0.7077372,0.72393745
+pengadilan yang mebaske dio dari penjaro,pengadilan yang membebaskan dia dari penjara,pengadilan yang membaskan dia dari penjarah,22.957488466614326,0.8627374,0.8498856,0.8562633
+surat pengangkatannyo hanya nunggu pengesaan dari kantornyo,surat pengangkatannya tinggal menunggu pengesahan dari kepala kantornya,surat pengangkatannya hanya menunggu pengesan dari kantornya,14.317200732647757,0.9374292,0.93258065,0.9349986
+"aku nak mabit anak anjing itu, tebabit wong bejalan","saya hendak melempar anak anjing itu, tapi terlempar orang yang sedang berjalan","saya mau memukul anak anjing itu, karena memukul orang yang berjalan",24.925832743644712,0.8980572,0.88355076,0.8907449
+jalan jao muat kakiku tekoler,jalan jauh membuat kakiku lemah,jalan jauh membuat kakiku berlubang,66.87403049764218,0.8850664,0.9401026,0.91175467
+dio tu galak perengkoni samo wong laen,dia itu suka memaksakan kehendak kepada orang lain,dia suka bertengkoni dengan orang lain,13.83254362586636,0.83801794,0.83109236,0.8345408
+macan temasuk binatang buas,harimau termasuk binatang buas,mainan termasuk binatang buas,59.460355750136046,0.9144689,0.9141318,0.9143004
+di garangan ini pacak kau tanami anggur,di teras rumah panggung ini dapat kamu tanami pohon anggur,di teras ini bisa kamu tanami anggur,13.391424795650432,0.90479994,0.8445114,0.87361676
+wong sakit yang idak pacak beuduk pacak diwuduki,orang sakit yang tidak bisa berwudu boleh diwudui,orang sakit yang tidak bisa berandalan dapat dipukuli,51.69731539571708,0.8893525,0.87495536,0.88209516
+aba meli bibit jambu bangkok,ayah membeli bibit jambu bangkok,ayah membeli bibit jambu bambu,66.87403049764218,0.94778347,0.94778347,0.94778347
+sedango kamek idup idup besamo,satu gubuk kecil kami hidup bersama,sedang kami hidup hidup bersama,23.020306832998244,0.8676001,0.7657232,0.8134844
+"sesungguhnyo kito ini meski lain suku, agama, warno kulit, dan sebagainyo adolah saudara.","sesungguhnya kita ini meski lain suku, agama, warna kulit, dan sebagainya adalah saudara","sesungguhnya kita ini meskipun berbeda suku, agama, warna kulit, dan sebagainya saudara",61.802665844182364,0.94701385,0.92909,0.9379663
+"mestinyo memang, namun kerep tesiwilke.","mestinya memang, namun selalu tidak diperhatikan","harusnya memang, tapi kerep tersiwilkan",13.74127285540009,0.80459714,0.80991507,0.8072473
+kamek sebukakan resio,kami saling membuka rahasia,kami saling membuka rahasia,100.00000000000004,0.9999999,0.9999999,0.9999999
+iwaknyo ditunu kagek malem bae,ikannya dibakar nanti malam saja,ikannya ditunu nanti malam saja,42.7287006396234,0.90239066,0.8715862,0.886721
+suda minum kopi duo cangkir badannyo seger lagi,"sudah minum kopi dua cangkir, badannya segar lagi",sudah minum kopi dua cangkir badannya bergegas lagi,49.62644776757999,0.90281844,0.8921405,0.8974477
+jangan galak sekasaran malu dijinggok wong,jangan suka sekasaran malu dilihat orang,jangan suka saling dekap malu dilihat orang,30.739407647563215,0.9100426,0.9089624,0.9095022
+"ati-atila samo dio, agak sarap dio tu","berhati-hatilah dengan dia, agak gila dia itu","hati-hati sama dia, agak sampah dia itu",25.848657697858535,0.8534527,0.8031244,0.827524
+alep-alep bae jadi wong tu,jadi orang jangan banyak bicara,alep-alep saja jadi orang itu,21.3643503198117,0.7033787,0.7555396,0.72852665
+jemuran ibok dikaburke angin,jemuran ibu dikaburkan angin,jemuran ibu dikaburkan angin,100.00000000000004,0.9999998,0.9999998,0.9999998
+bendero kito warnonyo merah samo puti,bendera kita warnanya merah dan putih,jendela kita warnanya merah dan muda,50.81327481546147,0.92332006,0.92332006,0.92332006
+dio inila yang selidik kasus ini,dia inilah yang menyelidik kasus ini,dia inilah yang selidik kasus ini,37.99178428257963,0.9532813,0.938277,0.94571966
+aba lagi makan bubur kacang ijo,ayah sedang makan bubur kacang hijau,ayah sedang makan bubur kacang ijo,75.98356856515926,0.93824565,0.9593968,0.9487034
+alangke susanyo nyari bini setio mak ini ari,alangkah susahnya mencari istri setia di zaman sekarang ini,alangkah sulitnya mencari istri setio sekarang ini,14.759564526951545,0.93567795,0.9171823,0.92633784
+nyingok keadaan mbiknyo tangis budak itu makin jadi,melihat keadaan ibunya tangis anak itu semakin menjadi,melihat keadaan ibunya tangis anak itu makin jadi,68.037493331712,0.92389774,0.9434562,0.9335745
+"jangan galak ngamburke makanan, beduso gek","jangan suka menghamburkan makanan, nanti berdosa","jangan suka menghamburkan makanan, berdosa nanti",66.87403049764218,0.9639038,0.963576,0.9637399
+kamek lebi ngutamoke kesehatan daripado harto,kami lebih mengutamakan kesehatan daripada harta,kami lebih menghargai kesehatan daripada harta,37.99178428257963,0.95429707,0.9558376,0.9550667
+dak kusangko biduan itu ruponyo digiloi ole budak mudo,tak kusangka penyanyi itu ternyata diidolakan oleh anak muda,tidak kusangka bibi itu rupanya digilirkan oleh anak muda,20.164945583740657,0.8724433,0.8712331,0.8718378
+"makonyo mang, gaul dikit jadi uwong.","makanya mang, bergaullah sedikit dengan orang","makanya paman, gula sedikit menjadi orang",9.287528999566801,0.83665866,0.80631506,0.8212067
+bencong itu pacak ngiasi penganten,banci itu bisa merias pengantin,bencong itu dapat mengisiasi pengantin,12.70331870386537,0.8536414,0.87842315,0.86585504
+wak ya nyimpen kabung dalam boloh,wak ya nyimpen air endapan enau dalam ember,wak ya menyimpan cabung di dalam toples,12.600736402830258,0.7466289,0.7429026,0.74476105
+ibok macalke ayuk ke pasar,ibu menyuruh ayuk ke pasar,ibu menyuruh kakak ke pasar,30.213753973567677,0.856053,0.8545333,0.85529244
+anak tetanggo sebela tu seumuran samo aku,anak tetangga sebelah itu sebaya dengan aku,anak tetangga sebelah itu seumuran sama saya,41.11336169005198,0.9016832,0.9016832,0.9016832
+songket bari tu berego nian mak ini,songket zaman dulu itu berharga sekali sekarang ini,songket bari itu bagus sekali seperti ini,8.051153633013374,0.83157945,0.8007561,0.8158767
+kerno pemimpin yang kurang arif hampir bae anak bua retok nak adu,karena pemimpin yang kurang bijaksana hampir saja anak buah ribut hendak berkelahi,karena pemimpin yang kurang arif hampir saja anak buah berandau,43.01463832259786,0.90164113,0.843428,0.8715636
+pantangi makan buah nanas,pantangi makan buah nanas,pantangi makan buah nanas,100.00000000000004,1.0000001,1.0000001,1.0000001
+mangko kito dak keno balak pakelah tangkal nyo,"supaya kita tidak terkena bencana, pakailah azimatnya","supaya kita tidak terkena penyakit kebal, pakailah tangkalnya",35.49481056010054,0.880861,0.8918856,0.88633895
+dak baek galak ngotaki wong tuo,tidak baik sering menipu orang tua,tidak baik suka menggotaki orang tua,22.957488466614326,0.8300146,0.87538654,0.852097
+kakinyo melepuh keno cairan kimia,kakinya melepuh terkena cairan kimia,kakinya melepuh terkena cairan kimia,100.00000000000004,0.9999999,0.9999999,0.9999999
+sayang nian cantek-cantek cuman dijadike wong umpan bos-bos,sayang sekali cantik-cantik hanya dijadikan umpan bos-bos,sayang sekali cantek-cantek cuman dijadikan orang umpan bos-bos,16.515821590069034,0.87477195,0.8976058,0.88604176
+lading nancep di dado tikus itu,pisau menancap di dada tikus itu,pisau nancep di dada tikus itu,53.7284965911771,0.9449596,0.9449596,0.9449596
+sabun itu kalu keno banyu laut idak bebui,sabun itu kalau kena air laut tidak berbusa,sabun itu kalau terkena air laut tidak berbuah,34.57207846419411,0.9133458,0.9269936,0.9201191
+kalu abis netek adek galak gumo,kalau habis menyusu adik suka muntah,kalau habis menetak adik sering gom,17.965205598154213,0.83943474,0.8234806,0.83138114
+sekola kito nak nerbitke majalah untuk pelajar,sekolah kita akan menerbitkan majalah untuk pelajar,sekolah kita akan menerbitkan majalah untuk mahasiswa,80.91067115702207,0.97948515,0.97948515,0.97948515
+banyu tu numpai celanonyo,air itu menumpahi celananya,air itu menumpai celananya,35.35533905932737,0.98250234,0.98250234,0.98250234
+duit nyuci tu arepan aku tiap bulan,uang mencuci itu harapanku setiap bulan,uang mencuci itu habis saya setiap bulan,30.739407647563215,0.9268573,0.9268573,0.9268573
+"berejo ngumpul dikit-dikit, ini perlu buat mahami kabar tetulis secaro jelas","berusaha mengumpulkan sedikit-sedikit, ini perlu untuk memahami kabar yang tertulis secara jelas","berejo ngumpul sedikit-sedikit, ini perlu membuat kabar tertulis secara jelas",29.251718341295526,0.8443066,0.83378065,0.8390106
+aba meli pacul di pasar 16,ayah membeli cangkul di pasar 16 ilir,ayah membeli pakol di pasar 16,32.159351091190125,0.8837258,0.8158896,0.84845394
+penumpang becak mang somad cantek nian,penumpang becak mang somad cantik sekali,penumpang bercak paman somad pintar sekali,10.682175159905853,0.8264656,0.8509095,0.83850944
+adek tiduk nyenyak nian,adik tidur nyenyak sekali,adik tidur cemberut sekali,35.35533905932737,0.87827384,0.88074327,0.8795068
+baru uberan dikit la bekeringet,baru lari-lari sedikit sudah berkeringat,baru saja bekeringan sedikit sudah bekeringan,17.965205598154213,0.79773843,0.7549571,0.7757584
+beberapo daera nuntut diturunkenyo rego sembako,beberapa daerah menuntut diturunkannya harga sembako,beberapo air nuntut diturungnya sembako,8.745825313180632,0.7188705,0.7150798,0.71697015
+dio dateng la ampir magrib,dia datang menjelang waktu magrib,dia datang sudah hampir magrib,23.643540225079395,0.8494911,0.80102676,0.82454735
+dio mandi di sungi,dia mandi di sungai,dia mandi di sungai,100.00000000000004,1.0,1.0,1.0
+"sudah nyapu lantai, dio ngurus kamar teduk","sesudah menyapu lantai, dia mengurus kamar tidur","setelah mencapuk lantai, dia mengurus kamar teduk",51.69731539571708,0.8757183,0.8542651,0.8648587
+"ban kempet, butuh ditampal","ban kempes, butuh ditambal","ban kempet, perlu ditampal",12.70331870386537,0.8381885,0.81583285,0.8268596
+badit-bandit tadi la ngacungi kamek lading samo parang,penjahat-penjahat tadi sudah menodongi kami pisau dan parang,bandit-bandit tadi sudah mengacungi kami pisau dan parang,41.11336169005198,0.8978119,0.8877566,0.8927559
+maling tu terengkus wong ronda malam tadi,maling itu dapat diringkus orang ronda tadi malam,pencuri itu terpukus orang ronda tadi malam,37.68499164492418,0.8905929,0.8786075,0.88455963
+babit maling itu samo batu!,lempar pencuri itu dengan batu!,babit pencuri itu sama batu!,22.957488466614326,0.89452916,0.868261,0.8811993
+pasti ditepati nyo kalu la bejanji dio tu,pasti ditepatinya jika sudah berjanji,pasti ditepatinya kalau sudah berjanji dia itu,18.575057999133602,0.86549354,0.9072895,0.8858988
+aku tu ado rasan samo awak tu,aku itu ada runding sama kamu,aku itu ada rasan sama kamu itu,30.739407647563215,0.8692306,0.876907,0.8730519
+"caknyo, aku dak usa ngomong lagi kerno la tewakili ole omongan pak ali","sepertinya, saya tidak usah berkata lagi karena sudah terwakili oleh perkataan pak ali",sepertinya saya tidak usah berbicara lagi karena sudah terwakili oleh omongan pak ali,40.304968802021214,0.89268005,0.9307295,0.9113078
+pistel kesenengan ibok,pempek yang di dalamnya diisi tumisan pepaya muda kesenangan ibu,pistel kesenengan ibu,2.6682865255867765,0.821156,0.6889313,0.7492548
+sejak aba dak katik tanggungan aku tamba banyak bae,sejak ayah tidak ada tanggunganku tambah banyak saja,sejak ayah tidak ada tanggung jawab saya tambah banyak saja,37.99178428257963,0.93085814,0.91683435,0.923793
+aku ni lagi banyak perago,saya ini sedang banyak masalah,saya ini sedang banyak berkelahi,66.87403049764218,0.83418906,0.9092494,0.8701034
+bilikku bebeber warno ijo daun,kamarku memakai tirai warna hijau daun,kamar saya berberwarni dengan daun,8.745825313180632,0.7118956,0.74040866,0.7258722
+tukang daging lagi nyuci batu mako mengkilat,tukang daging sedang membersihkanbatu asahan supaya mengkilat,tukang daging sedang mencuci batu supaya mengkilat,30.739407647563215,0.91392756,0.8646071,0.8885835
+"laju buat apo dioceke. betemu yang bagus dibarengi senyum, syukur. sebaliknyo kito ngurut dado dewek.","terus untuk apa diocehkan. bertemu yang bagus bersamaan dengan senyum, syukur. sebaliknya kita mengurut dada sendiri","terus buat apa diocekan. bertemu yang bagus dibarengi senyum, syukur. sebaliknya kita mengurut dada sendiri",58.02237280477332,0.92857456,0.9359454,0.93224543
+hampir aku luko tegolok waktu kerusuhan,hampir saya luka kena golok waktu terjadi kerusuhan,hampir aku terpukul terpukul waktu kerusuhan,7.654112967106117,0.7934518,0.80556566,0.79946285
+kalu dak katek halangan kito ngerayoke ulang taon andi minggu ini,"kalau tidak ada halangan, kita akan merayakan ulang tahun andi minggu ini",kalau tidak ada hambatan kita membahas ulang tahun ini,15.564390138142427,0.85590506,0.8234325,0.8393549
+kalu muat cuko pempek lemak make udang,kalau membuat cuka pempek enak pakai udang gerapu,kalau membuat kue pempek enak memakai udang,17.026116978186877,0.9057423,0.8688156,0.8868948
+pacak nian mang cek tu ngeyakinke bininyo kalu dio tu setio,pandai sekali paman meyakinkan istrinya bahwa dia setia,bisa sekali pacak pacak itu menguyakinkan istrinya kalau dia itu setia,5.300156689756297,0.8121309,0.84468263,0.828087
+wong tuwo jaman bingen galak pingit anak gadisnyo kalu maraki kawinan,orang tua zaman dulu memingit anak gadisnya bila mendekati pernikahan,orang tua zaman dahulu suka memukuli anak gadisnya kalau memukuli perkawianan,17.542198478193427,0.82620203,0.8359628,0.83105373
+ali tu gelarnyo raden,ali itu gelarnya raden,ali itu gelarnya raden,100.00000000000004,1.0000002,1.0000002,1.0000002
+ngambeki beling di jalan bae kito la bepahalo,mengambil pecahan kaca di jalan saja berpahala,menghalangi pagar di jalan saja kita sudah berhalo,20.556680845025987,0.7681577,0.79572624,0.78169894
+"kagum nian aku nyingok dio begawe, pacak rese sekejap mato","kagum sekali aku melihat dia bekerja, dapat bersih sekejap mata","kagum sekali saya melihat dia bekerja, bisa merasakan sekejap mata",31.7023313852343,0.93308246,0.92123264,0.9271197
+sedobelan jadi kito maen,saling dobel jadi kita main,saling dobel jadi kita main,100.00000000000004,0.9999998,0.9999998,0.9999998
+ko ayong selaen betoko di cinde betoko jugo di duo enem,koko ayong selain bertoko di pasar cinda bertoko juga di pasar dua enam,ko ayong selaen bertoko di cinde bertoko juga di dua enam,17.676084425360003,0.86555386,0.8478724,0.85662186
+wong kate biasonyo pendek idak cak wong biaso,orang katai biasanya pendek tidak seperti orang normal pertumbuhannya,orang kaya biasanya pendek tidak seperti orang biasa,47.750342648354646,0.9058944,0.8484162,0.87621367
+nasi angetan ini masi lemak kito makan,nasi hangatan ini masih enak kita makan,nasi angetan ini masih enak kita makan,64.34588841607616,0.95465064,0.95465064,0.95465064
+awak ni galak nian naluke ari,kamu ini senang sekali naluke hari,kamu ini suka sekali mencangkul hari,19.304869754804482,0.83354163,0.8346107,0.8340758
+sedio rokok lebih idak awak ye?,sedia rokok apa tidak kamu ya?,sudah lama merokok lebih tidak kamu ya?,34.57207846419409,0.83594465,0.8501203,0.84297293
+aku dak reti baso pilem barat yang diputer di bioskop itu,aku tidak paham bahasa dalam film asing itu,saya tidak mengerti bahasa palembang yang dipakai di bioskop itu,5.522397783539471,0.7824387,0.81016004,0.7960582
+kerno banyak pikiran lamo-lamo palaknyo ngundul dewek,karena banyak pikiran lama-lama kepalanya menjadi gundul sendiri,karena banyak pikiran lama-lama kepalanya kusut sendiri,55.780028607687655,0.9379674,0.9287186,0.9333201
+"ih, alangke ringam aku nyingok budak duo itu","ih, alangkah risihnya saya melihat orang berdua itu","ah, alangkah sering aku melihat anak dua itu",11.339582221952005,0.8874059,0.83094823,0.85824955
+ebok dang ngacarke tetanggo sebela,ibu sedang membuatkan acar untuk tetangga sebelah,ibu sedang membuat acarkan tetangga sebelah,19.43309443637607,0.93165755,0.90766424,0.9195044
+ibok meli pot plastik baru bakal tanemannyo,ibu membeli tempat bunga yang baru dari plastik untuk tanamannya,ibu membeli pot plastik baru untuk menanamnya,10.759051250985635,0.86553305,0.8518504,0.8586373
+kalu dak katik uzur gek aku dateng ke ruma kau,"kalau tidak ada halangan, nanti saya datang ke rumahmu","kalau tidak ada uzur, nanti saya datang ke rumahmu",65.80370064762461,0.9534209,0.9534209,0.9534209
+motor tu oli nyo abis,motor itu olinya habis,motor itu rusak,39.43223765116288,0.85599893,0.81748843,0.8363005
+kato-kato mengemban amanah tu jangan dianggap sepele dan cuma ucapan tapi harus dijadike tugas wajib yang harus dipertanggung jawabke dunio dan akhirat.,"kata-kata mengemban amanah itu jangan dianggap sepele dan cuma ucapan, tetapi harus dijadikan tugas wajib yang dipertanggungjawabkan dunia dan akhirat","kata-kata mengemban amanah itu jangan dianggap sepele dan hanya ucapan, tetapi harus dijadikan tugas wajib yang harus dipertanggungjawabkan dunia dankherat",68.91557807535084,0.92814374,0.926526,0.92733413
+polisi la tejingok dimano bandet itu besimpen,polisi sudah mengetahui dimana penjahat itu bersembunyi,polisi sudah melihat di mana bandit itu bersembunyi,15.619699684601276,0.9244317,0.9191553,0.92178595
+"uji nyai, bebaso yang baik itu bebaso yang leser","kata nenek, berbahasa yang baik itu berbahasa yang benar","menurut nenek, huruf yang baik itu huruf yang halus",20.556680845025987,0.8552783,0.86306787,0.8591555
+borok lukonyo dak baek-baek,borok lukanya tidak sembuh-sembuh,wajah lukanya tidak baik-baik,31.947155212313625,0.8530346,0.8022814,0.8268799
+oi dasar tulang ulok galo awak itu,oi dasar tukang bujuk semua kamu itu,"hai, tulang ulok semua kamu itu",24.446151121745054,0.81768346,0.8055054,0.8115487
+badan awak ini besak nian,tubuh kamu ini besar sekali,badan kamu ini besar sekali,66.87403049764218,0.97963184,0.97963184,0.97963184
+ampir bae retok nak adu tegem.,"hampir saja berakibat ribut, mau terjadi adu jotos",ampir saja retok mau mengaduk tegem,5.854497694024015,0.73549896,0.7231627,0.7292787
+yakini bae la kalu dio itu benar,yakini sajalah kalau dia itu benar,percaya saja kalau dia itu benar,50.81327481546147,0.89602494,0.8567114,0.87592727
+rok dio galak disingkap samo kawannyo,rok dia sering disingkap kawannya,rok dia suka disingkap dengan temannya,17.965205598154213,0.8965282,0.9085039,0.9024763
+"supayo kulitnyo berse, penganten itu biasonyo tangas","agar kulitnya bersih, pengantin itu biasanya mandi uap","supaya kulitnya berserah, pengantin itu biasanya berantas",32.260135189272866,0.91226315,0.880918,0.8963166
+mak ini tukang dang ngecor ruma aba,saat ini tukang sedang mengecor rumah ayah,sekarang tukang kayu mengecor rumah ayah,27.48254571080018,0.9022926,0.8951131,0.89868855
+dapetke sikok jadila,dapatkan satu jadilah,dapat satu jadilah,55.03212081491043,0.96653044,0.94789743,0.9571233
+aba miaro anak ayam,ayah memelihara anak ayam,ayah memanggil anak ayam,35.35533905932737,0.91126823,0.8806708,0.89570826
+palak aku bedekak dikekeki budak itu,kepala saya berbunyi kak dijitak anak itu,kepala saya tidak sengaja dipukuli anak itu,18.575057999133602,0.8122107,0.7925682,0.8022692
+bersikela papan bur tu dengen penghapus,bersihkanlah papan tulis itu dengan penghapus,selemlah papan bur itu dengan penghapus,32.46679154750989,0.9083928,0.88971215,0.8989554
+"kalu di rumah, aba galak besewet","kalau di rumah, ayah suka memakai sarung","kalau di rumah, ayah suka memakai pakaian sewet",72.59795291154772,0.9307209,0.9537661,0.9421026
+jingoklah tu banyak porang gawe kito,lihatlah banyak orang yang membantu pekerjaan kita,lihatlah itu banyak porang pekerjaan kita,16.341219448835542,0.842732,0.866148,0.8542796
+gek ku usahoke cak mano be caronyo mengko berasil,nanti aku usahakan bagaimana pun caranya supaya berhasil,nanti saya usahikan bagaimana saja caranya supaya berasil,13.134549472120788,0.85974,0.88675773,0.8730399
+baju awak samo baju aku setulukan,baju kamu dan baju saya sama ukurannya,baju kamu dan bajuku saling tumpang tindih,24.446151121745054,0.77654266,0.8474784,0.8104613
+aku nyertoke surat tugas untuk pak camat,aku menyertakan surat tugas untuk pak camat,saya mendapat surat tugas untuk pak camat,61.47881529512643,0.9437299,0.9140357,0.92864543
+harto yang ditinggalke dak pacak kalu nak diwariske samo anak angkat karno yang berhak itu anak kandung,"harta yang ditinggalkan tidak bisa jika mau diwariskan kepada anak angkat, yang berhat adalah anak kandung",harta yang ditinggalkan tidak bisa jika akan diwariskan kepada anak angkat karena yang berhak itu anak kandung,47.0871306001523,0.94787407,0.94787407,0.94787407
+apo isi dalam tas itu pecaknyo ado yang begerak-gerak?,apa isi dalam tas itu sepertinya ada yang bergerak-gerak?,apa isi dalam tas itu sepertinya ada yang bergerak-gerak?,100.00000000000004,0.99999994,0.99999994,0.99999994
+dio mapak tamu,dia menyambut tamu,dia membiasakan tamu,34.66806371753173,0.7267897,0.740473,0.7335675
+dio lagi ngegulung jalonyo,dia sedang menggulung jalanya,dia sedang menggoreng jalonnya,31.947155212313625,0.8642668,0.8624751,0.86337
+lemak berkawan samo dio wongnyo rama,enak berteman dengan dia orangnya ramah,enak berteman dengan orang yang ramah,32.46679154750989,0.9267756,0.9139718,0.92032915
+cobo cireni dukin,coba kenali dulu,coba sireneni dulu,34.66806371753173,0.8564843,0.88383305,0.8699438
+bilik kito ni beamben bari warisan dari buyut kito,kamar kita ini memiliki amben kuno warisan dari nenek buyut kita,kamar kita ini beramben bari warisan dari buyut kita,20.88702936655045,0.8637137,0.85307074,0.85835916
+cek mamat nak ke mano?,cek mamat mau ke mana?,kak mamat mau pergi ke mana?,30.739407647563215,0.86076796,0.8778792,0.86923933
+selopi aku,pakaikan sandal aku,selompis saya,0.0,0.72566754,0.7159303,0.72076607
+adek sedeng dicewoki ibok,adik sedang diceboki ibu,adik sedang dipukuli ibu,35.35533905932737,0.90713674,0.9291373,0.9180052
+mato ayam tu picek,mata ayam itu buta sebelah,mata ayam itu berpisah,46.30777161991026,0.83331484,0.8657552,0.84922534
+ia bediri di luap gedung,dia berdiri di luar gedung,ia berdiri di depan gedung,23.643540225079395,0.9454844,0.9454844,0.9454844
+hore... aku kacur!,hore... aku melempar oncak duluan,wah... saya pecah!,21.191828141393902,0.7319606,0.6987239,0.71495616
+kito bali-balike bae segalonyo sudah suratan takdir yang ditetapke allah swt.,kita kembalikan saja semuanya sudah suratan takdir yang ditetapkan allah swt.,kita lihat saja segalanya sudah suratan takdir yang ditetapkan allah swt,55.487266051115746,0.9208832,0.92077374,0.92082846
+pala ikan delek itu ditutus ole umar dengen batu giligan,kepala ikan gabus itu dipukul oleh umar dengan batu gilingan,kepala ikan delek itu ditutus oleh umar dengan batu giligan,32.46679154750989,0.93256867,0.92357475,0.9280499
+roy suryo betrimokase samo gubernur sumsel karno la nyukseske pelaksanaan isg,roy suryo berterima kasih kepada gubernur sumsel karena telah menyukseskan pelaksanaan isg,roy suryo bertimpakas dengan gubernur sumsel karena sudah mengusahkan pendirian isg,16.76478605134306,0.91720724,0.9076421,0.9123996
+jelitke mato awak kalu belum jelas,pelototkan matamu kalau belum jelas,jelitkan mata kamu kalau belum jelas,30.213753973567677,0.89846873,0.89846873,0.89846873
+lemak la awak tu betuan cino yang baek,enaklah kamu itu bertuan cina yang baik,enaklah kamu itu bertun cina yang baik,41.11336169005198,0.985809,0.985809,0.985809
+di kelompok itu dio jadi oncak,di kelompok itu dia yang diunggulkan,di kelompok itu dia jadi oncak,50.81327481546147,0.8720348,0.85375154,0.8627963
+"buat nyalangi kemacetan, plisi ngalike jalan ketibo lain","untuk menghindari kemacetan, polisi mengalihkan jalan kearah lain","buat mencelai kemacetan, polisi membalik jalan ketiga lain",20.164945583740657,0.8656699,0.84390116,0.8546469
+kalu terang benderang cak ini lemak makar jagung rame-rame,jika terang benderang seperti ini enak membakar jagung beramai-ramai,kalau terang bending seperti ini enak makar jagung rame-rame,20.164945583740657,0.7857637,0.7926152,0.78917456
+angkatan bersenjata republik indonesia disingkat abri,angkatan bersenjata republik indonesia disingkat abri,angkatan bersenjata Republik indonesia disingkat teras,22.957488466614326,0.92194533,0.9127523,0.91732574
+kami la siap tinggal jepret bae,kami sudah siap tinggal jepret saja,kami sudah siap tinggal jewet saja,53.7284965911771,0.9619348,0.9619348,0.96193475
+iwak sepat banyak dijual di pasar,ikan sepat banyak dijual di pasar,ikan sepat banyak dijual di pasar,100.00000000000004,0.9999998,0.9999998,0.9999998
+jinten pacak juga untuk bumbu masak,jintan dapat juga untuk bumbu masak,jinten bisa juga untuk bumbu masak,50.81327481546147,0.97398067,0.97398067,0.97398067
+digerakke dukin baru nak begawi,digerakkan dulu baru mau kerja,dibuatkan dulu baru mau berjualan,39.76353643835254,0.8235117,0.85222775,0.83762366
+bicik nak ke pasar samo kawannyo,bibi ingin ke pasar dengan temannya,bibi mau ke pasar sama temannya,19.304869754804482,0.8950293,0.8984854,0.896754
+idak pacak kito peloki pengulangan kesalaan cak ini,tidak bisa kita mengikuti pengulangan keselahan seperti ini,tidak bisa kita ikuti pengulangan masalah seperti ini,27.05411345269698,0.9268321,0.90557384,0.91607964
+kau duduk mantep be jangan begeser dikit,kamu duduk mantap saja jangan bergeser sedikitpun,kamu duduk mantap saja jangan bergeser sedikit,80.91067115702207,0.98181367,0.9698913,0.9758161
+dua beradek itu diwarisi harto sehargo ratusan juta ole wong tuonyo,bea bersaudara itu diwarisi harta bernilai ratusan juta oleh orang tuanya,dua bersaudara itu diwariskan harta seharga ratusan juta oleh orang tuanya,41.72261448611505,0.9106494,0.90740144,0.9090225
+bangau tu makanannyo iwak,burung bangau itu makanannya ikan,ikan walang itu makanannya ikan,39.76353643835254,0.89677286,0.8680177,0.88216096
+geleran ditole dak katik lagi,ketika ditoleh tidak ada lagi,geleran ditole tidak ada lagi,39.76353643835254,0.81817716,0.8455204,0.8316241
+aku apal nian isi buku itu,aku hafal sekali isi buku itu,saya tidak sengaja apal isi buku itu,24.446151121745054,0.83281726,0.863909,0.8480782
+ruma tu dirangkoi dulu sebelum didirike,rumah ini dibuatkan rangka sebelum didirikan,rumah itu dirangkai dulu sebelum didirikan,17.965205598154213,0.8436259,0.8568406,0.85018194
+amen ngomong dio tu katek tetedeng,kalau berbicara dia itu terus-terang,kalau katanya dia tidak terdidik,12.70331870386537,0.77023035,0.732651,0.75097084
+adek dibelike aba sepatu,adik dibelikan oleh ayah sepatu,adik dibelikan ayah sepatu,35.186297399811885,0.94261587,0.9291551,0.9358371
+adek siget ngubeki banyu jeru ember,adik sibuk mengaduki air di dalam ember,adik sibuk mengangkuti air dalam ember,20.547995616750768,0.9150351,0.924352,0.9196699
+dekat rumaku ado perigi tuo,dekat rumahku ada sumur tua,dekat rumah ada perikit tua,14.058533129758727,0.8451319,0.853418,0.8492547
+dio tu bejalan ngelek nian,dia itu berjalan lambat sekali,dia itu berjalan ngelek sekali,42.7287006396234,0.8850632,0.8850632,0.8850632
+doa yang kau baco tadi dari mano,doa yang kamu baca tadi dari mana,doa yang kamu baca tadi dari mana,100.00000000000004,0.9999999,0.9999999,0.9999999
+budak duo itu pecaknyo la seiyoan nian,dua orang anak itu sepertinya sudah seiya sekata,anak dua itu sepertinya sudah saling cemberut sekali,23.356898886410004,0.8253477,0.83570164,0.83049244
+aba ngoyek batang jambu mangko buanyo nyampak galo,ayah menggoyang pohon jambu agar buahnya jatuh semua,ayah menggoyangkan pohon jambu supaya baunya jatuh semua,16.515821590069034,0.91150534,0.93728137,0.92421365
+semalam ibok jinggok puntianak di ruma kosong itu,semalam ibu melihat hantu perempuan di rumah kosong itu,semalam ibu sering berpisah di rumah kosong itu,36.28241434631104,0.88104784,0.89739925,0.88914835
+jangan sala sangko dulu dek.,jangan salah sangka dulu dik,jangan salah sangka dulu dik,100.00000000000004,1.0,1.0,1.0
+janganla dio dicebil terus cak itu,janganlah dia dicibir terus seperti itu,janganlah dia dicebil terus seperti itu,37.99178428257963,0.9489303,0.9287491,0.93873125
+sari ngerokok sampe duo bungkus,sehari merokok sampai dua bungkus,hari mengerikan sampai dua bungkus,39.76353643835254,0.89573944,0.8796239,0.8876085
+dio masu piring dulu baru ngepel,dia mencuci dahulu baru mengepel,dia membasahi piring dahulu baru mengepel,32.46679154750989,0.8369338,0.8923583,0.86375785
+"na, itu dio dateng","nah, itu dia datang","nah, itu dia datang",100.00000000000004,0.99999994,0.99999994,0.99999994
+seinget aku diotu cerudikan,seingat saya dia itu suka usil,seingat saya itu cerudikan,21.444097124017667,0.8741104,0.8563496,0.8651389
+dio nyongorke mulutnyo,dia memonyongkan mulutnya,dia menggoreng mulutnya,34.66806371753173,0.91286623,0.8935528,0.9031063
+dio ditelpon pacarnyo,dia ditelepon pacarnya,dia ditelepon pacarnya,100.00000000000004,1.0000001,1.0000001,1.0000001
+kalu ujan dijemur dak kering,kalau hujan barang yang dijemur tidak kering,kalau hujan dimiring tidak kering,20.252884954471366,0.8714026,0.84884393,0.85997534
+dio tu anginan-anginan idak pacak dipegang kendaknyo,"dia itu angin-anginan, tidak bisa dipahami kehendaknya",dia itu berandalan-andalan tidak bisa dipegang kemauannya,16.10230726602675,0.8120879,0.8144867,0.8132855
+jalan ini becabang duo,jalan ini terbelah dua,jalan ini bercabang dua,35.35533905932737,0.8902416,0.88745,0.8888436
+segalo yang diucapke itu katik ado yang bener,semua yang dikatakan itu tidak ada yang benar,semua yang dikatakan itu tidak ada yang benar,100.00000000000004,1.0000002,1.0000002,1.0000002
+geta karet itu ditenggelemke dulu di banyu baru dijual mangko berat,getah karet itu ditenggelamkan dahulu dalam banyu setelah itu baru dijual supaya berat,tabir karet itu digelemkan dulu di air baru dijual untuk berat,9.345091860762494,0.8509524,0.82872355,0.8396909
+bangunan besak itu ditukangi ole wong dari jawo,bangunan besar itu ditukangi oleh orang dari jawa,bangunan besar itu ditukangi oleh orang dari jawa,100.00000000000004,1.0,1.0,1.0
+kalu ditembemke dikit lagi pasti cantek nian awak ni,jika ditembamkan sedikit lagi pasti cantik sekali anda ini,kalau ditembemkan sedikit lagi pasti kamu ini pandai sekali,20.164945583740657,0.8291969,0.8379467,0.83354884
+ibok lagi ngalengke kerupuk,ibu sedang memasukkan kerupuk ke dalam kaleng,ibu sedang mengalengkan kerupuk,16.70067963244422,0.86587715,0.8104278,0.8372354
+tulung bantu aku nyebut namo-namo nabi,tolong bantu menyebutkan nama-nama nabi,tolong bantu saya mencabut nama-nama nabi,22.957488466614326,0.84069633,0.8749058,0.85746
+labu lemak dibuat sayur,labu air enak dimasak sebagai sayur,labu enak dibuat sayur,12.750736437345598,0.8894315,0.8404634,0.86425436
+la enem taun masi lum tetembok jugo,sudah enam tahun tapi belum terpasang juga temboknya,sudah lama masih belum tertembok juga,7.654112967106117,0.7794397,0.76015145,0.7696748
+"kalu bulan puaso, begulo lares dibeli uwong di pasar","jika bulan puasa, gula batu laris dibeli orang di pasar","kalau bulan puasa, gula laris dibeli orang di pasar",59.54165059120785,0.9267335,0.9298214,0.92827487
+dio di pantak iwak lele,dia dipantak ikan lele,dia di bawah ikan lele,23.643540225079395,0.8905491,0.8590976,0.8745407
+mak ini sepak kpk nyari siapo dalang kasus century jugo siapo dalang kasus pajak.,sekarang kpk mencari siapa dalang dari kasus century dan siapa dalang dari kasus pajak,sekarang sepak kpk mencari siapa yang terdalang kasus century juga siapa yang terdalang kasus pajak,15.310245441182436,0.84153247,0.8648369,0.85302556
+ayuk keramas make sampo lida buayo,kakak keramas menggunakan sampo lidah buaya,kakak terlalu lama memakai sampo lidah buayo,14.535768424205482,0.88448274,0.88508105,0.88478184
+dio yang ngerajoi rompok itu,dia yang merajai kelompok itu,dia yang merajahi rumah itu,23.643540225079395,0.89448684,0.9124731,0.9033905
+"cak mano caro nak nenangke kelas semilan tu, ye?","bagaimana cara menenangkan siswa kelas sembilan itu, ya?","bagaimana cara menenangkan kelas semilan itu, ya?",39.93879176377878,0.93763137,0.92965364,0.93362546
+besi tuo itu la bekarat,besi tua itu sudah berkarat,besi tua itu sudah berkarat,100.00000000000004,1.0000002,1.0000002,1.0000002
+kalu ado sinar matoari jingokla bayang-bayang di atas tana,ketika ada sinar matahari lihatlah bayang-bayang di atas tanah,kalau ada sinar matahari lihatlah bayang-bayang di atas tanah,86.33400213704509,0.94376934,0.9579936,0.9508283
+listrik tetanggo dicabut petugas kerno la tigo bulan nunggak,listrik tetangga dicabut petugas karena sudah tiga bulan menunggak,listrik tetangga dicabut petugas karena sudah tiga bulan menjenggok,86.33400213704509,0.95748746,0.9695666,0.9634891
+tiap jumat wong lanang jumatan,tiap hari jumat laki-laki menjalankan salat jumat,setiap jumat orang laki-laki jumatan,8.515289178380433,0.81623894,0.7779458,0.79663247
+kito harus nyedekahi wong tuo kito,kita harus menyedekahi orang tua kita,kita harus mencedekahi orang tua kita,37.99178428257963,0.9227892,0.91933554,0.92105913
+kaco ini nak dipasang di mano,kaca ini akan dipasang di mana,lubang ini akan dipasang di mana,75.98356856515926,0.94042444,0.94042444,0.9404244
+kamek nak ke dango dukin,kami akan pergi ke gubuk kecil,kami mau ke jalan dulu,10.40059768900531,0.772015,0.7847307,0.77832085
+"kapan budak itu nak lewat sini, nak diadang ole adek","bila anak itu lewat sini, akan diadang oleh adik","ketika anak itu akan lewat sini, akan diadang oleh adik",63.15552371794039,0.9544197,0.96371925,0.95904684
+gaji aba paspasan untuk makan be,gaji ayah pas-pasan untuk makan saja,gaji ayah paspasan untuk makan saja,37.99178428257963,0.95563805,0.933285,0.94432926
+mase pagi wong-wong yang begawe di kantor itu la kabur,masih pagi orang-orang yang bekerja di kantor itu sudah menghilang,masih pagi orang-orang yang bekerja di kantor itu sudah kabur,88.01117367933934,0.96382743,0.9484269,0.9560651
+banyak wong plaju bedagang iwak di pasar enam belas,banyak orang plaju berdagang ikan di pasar enam belas,banyak orang berjualan ikan di pasar enam belas,52.4735797760732,0.92868686,0.9139373,0.921253
+"alangke penuh isi kopor ini, berat jugo mawaknyo","alangkah penuh isi koper ini, jadi berat","alangkah penuh isi kopor ini, berat juga membawanya",23.356898886410004,0.885558,0.9153001,0.90018344
+ole aku banyak bawakan laju plisi betino yang nuntunke anak aku tadi,karena saya banyak yang dibawa lalu polisi wanita yang menntunkan anak kita tadi,karena saya banyak membawa lalu polisi perempuan yang menuntunde anak saya tadi,16.402120362555568,0.8748796,0.8712928,0.8730825
+bajunyo bekantong duo ikok,bajunya mempunyai kantong dua buah,bajunya berkantong dua buah,27.534765745159184,0.86176026,0.88487095,0.87316275
+aku sarati kamu mangko galak samo aku,aku guna-gunai kamu biar mau dengan aku,saya sarat kamu supaya mau sama saya,7.809849842300641,0.7734192,0.7224042,0.7470417
+"lamo nian kau datang, aku la dicagaki dari tadi","lama sekali kamu datang, aku sudah berdiri seperti tiang sedari tadi","lama sekali kamu datang, saya sudah dihalangi dari tadi",34.98330125272251,0.8856646,0.85683274,0.8710101
+"waktu dio kawen bewali dengen hakim karno abanyo tek lagi, dulur lanang juga katik dio tu","ketika dia menikah berwali dengan hakim karena ayahnya tidak ada lagi, saudara laki-laki juga tidak ada","ketika dia menikah dengan hakim karena ayahnya tidak lagi, saudara lelaki juga tidak ada dia itu",41.41238765665521,0.90381175,0.869896,0.8865296
+"enggut kito adek-beradek, tapi kalu dulur kito salah, yo diukum sesuai dengan ukum yang belaku","meskipun kita adik-beradik, tapi kalau saudara kita salah, ya dihukum sesuai dengan hukum yang berlaku","enggut kita adik-beradek, tetapi kalau saudara kita salah, ya dihukum sesuai dengan perintah yang berlaku",54.15789031416762,0.9325888,0.9478389,0.94015205

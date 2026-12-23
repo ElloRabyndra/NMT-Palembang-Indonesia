@@ -1,0 +1,22 @@
+=== RINGKASAN TOKENISASI DAN PEMBAGIAN DATASET ===
+
+Model tokenizer  : facebook/mbart-large-50-many-to-many-mmt
+Source language  : id_ID (Bahasa Palembang)
+Target language  : id_ID (Bahasa Indonesia)
+Max length       : 79 token
+Random seed      : 42
+
+Total corpus     : 6400 pasangan kalimat
+Train            : 5120 pasangan (80.0%)
+Validation       : 640 pasangan (10.0%)
+Test             : 640 pasangan (10.0%)
+
+Panjang token Palembang — min: 4, max: 79, rata-rata: 13.9
+Panjang token Indonesia  — min: 4, max: 59, rata-rata: 11.9
+Baris melebihi max_length: 0 (akan di-truncate saat training)
+
+File output:
+  output/train.csv       (5120 baris)
+  output/val.csv         (640 baris)
+  output/test.csv        (640 baris)
+  output/token_stats.csv (statistik token per split)

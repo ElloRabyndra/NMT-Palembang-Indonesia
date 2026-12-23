@@ -1,0 +1,7 @@
+group,side,n,min,max,mean,p95,p99,above_max_length
+all_training,source_tokens,8479,4,79,13.84066517277981,23.0,31.0,22
+all_training,target_tokens,8479,4,59,12.001651138105908,19.0,25.0,5
+original_training,source_tokens,5120,4,79,13.873828125,24.0,33.0,21
+original_training,target_tokens,5120,4,59,11.9568359375,20.0,27.8100000000004,5
+augmented_training,source_tokens,3359,5,45,13.790116105983923,22.0,27.0,1
+augmented_training,target_tokens,3359,5,30,12.069961298005358,19.0,22.0,0

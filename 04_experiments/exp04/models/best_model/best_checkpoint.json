@@ -1,0 +1,18 @@
+{
+  "experiment_id": "exp04",
+  "run_fingerprint": "1552069ef4c947c16a89dc1cd8b3b1d467af19e6671db94e0c1370fa1e4479f6",
+  "data_fingerprint": "3b1e7258c9a1e81628bb3e03b2a23d2318e4c2a74b33c55df4a9ad929890f242",
+  "best_epoch": 3,
+  "validation_loss": 1.558800270780921,
+  "source_id": "pl_PL",
+  "target_id": "id_ID",
+  "max_length": 40,
+  "file_sha256": {
+    "config.json": "b73b8bc4f70aaf61a6e91636942d7848891657e440ec686d7bb5233a7dad43ec",
+    "generation_config.json": "956e3f65ff10de56fc89e108f202ccb0b4092666a4484d4ea1fd9d357c37d82e",
+    "model.safetensors": "0bd614ae0afe2b1b8caa4130062c1b872a594e372e53e2810736f5f47d76bae4",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "91711dba7bc50261636fc1493317e12b3295133974d56edc925d22f1afa807eb",
+    "tokenizer_config.json": "1bd8a346805c7f5381c9681df7ce3e924bd6f24fa7dc3387e2362974b29f7818"
+  }
+}

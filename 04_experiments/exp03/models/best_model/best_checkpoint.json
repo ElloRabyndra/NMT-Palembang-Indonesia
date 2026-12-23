@@ -1,0 +1,18 @@
+{
+  "experiment_id": "exp03",
+  "run_fingerprint": "747a38e2c8d7efd1b73903b885d7d5ad8af45a39b0b192a1f8feabcdbe79a76f",
+  "data_fingerprint": "3b1e7258c9a1e81628bb3e03b2a23d2318e4c2a74b33c55df4a9ad929890f242",
+  "best_epoch": 2,
+  "validation_loss": 1.5888262555003165,
+  "source_id": "id_ID",
+  "target_id": "id_ID",
+  "max_length": 40,
+  "file_sha256": {
+    "config.json": "b73b8bc4f70aaf61a6e91636942d7848891657e440ec686d7bb5233a7dad43ec",
+    "generation_config.json": "956e3f65ff10de56fc89e108f202ccb0b4092666a4484d4ea1fd9d357c37d82e",
+    "model.safetensors": "207ef201b99dd9c3081be80e389c5d42aad86871a13287c1692e575dff5f3877",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "91711dba7bc50261636fc1493317e12b3295133974d56edc925d22f1afa807eb",
+    "tokenizer_config.json": "05b966f95f90862239bcccfa94906325e704697684b39f9ffef82cb067d9f452"
+  }
+}

@@ -1,0 +1,5 @@
+split,jumlah_pasangan,pal_token_min,pal_token_max,pal_token_mean,pal_token_median,indo_token_min,indo_token_max,indo_token_mean,indo_token_median
+train,5120,4,79,13.87,13.0,4,59,11.96,11.0
+val,640,6,49,13.93,13.0,5,39,11.96,11.0
+test,640,5,52,13.8,13.0,5,41,11.86,11.0
+all,6400,4,79,13.87,13.0,4,59,11.95,11.0
