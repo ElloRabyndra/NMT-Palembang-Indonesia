@@ -1,7 +1,7 @@
 ---
 language:
 - id
-- plg
+- mui
 multilinguality:
 - multilingual
 task_categories:
@@ -15,30 +15,32 @@ license: mit
 # Palembang-Indonesian Parallel Corpus
 
 ## Dataset Description
-This dataset contains a parallel corpus of Palembang and Indonesian sentences, constructed to support Neural Machine Translation (NMT) research for the Palembang language, a low-resource language spoken primarily in South Sumatra, Indonesia.
 
-The corpus was developed in two subsets:
-1.  **Original Subset**: Sentences extracted and curated directly from the official Palembang-Indonesian dictionary published by the Balai Bahasa Provinsi Sumatera Selatan.
-2.  **Augmented Subset**: An expanded corpus utilizing synonym-based data augmentation on the Indonesian side to increase the volume of training data.
+This dataset contains Palembang-Indonesian sentence pairs built for Neural Machine Translation (NMT) research. Palembang is a low-resource language spoken mainly in Palembang and the surrounding area of South Sumatra, Indonesia.
 
-The linguistic and cultural validity of the dataset was verified by the Sultanate of Palembang Darussalam (Sultan Iskandar Mahmud Badaruddin), ensuring the preservation of local wisdom and accurate translation quality. This project aligns with the Sustainable Development Goals (SDG 17: Partnerships for the Goals) through the collaboration of government institutions, cultural authorities, and academic research.
+The corpus has two subsets:
 
-- **Supported Languages:** Palembang (`plg`) and Indonesian (`ind` / `id`).
+1. **Original subset**: sentence pairs extracted from the example sentences of the official Palembang-Indonesian dictionary published by Balai Bahasa Provinsi Sumatera Selatan.
+2. **Augmented subset**: the original pairs plus new pairs created by substituting synonyms on the Indonesian side.
+
+- **Languages:** Palembang and Indonesian (`id`). ISO 639-3 has no separate active code for Palembang. Its former code `plm` was merged into Musi (`mui`) in 2008, so the metadata uses `mui`.
 
 ## Dataset Structure
 
 ### Data Subsets
-The dataset is provided in two distinct subsets:
-- **`original`**: Contains 6,400 clean and verified parallel sentences.
-- **`augmented`**: Contains 10,603 parallel sentences (the original 6,400 sentences plus 4,203 augmented variations).
+
+- **`original`**: 6,400 clean sentence pairs.
+- **`augmented`**: 10,603 sentence pairs (the 6,400 original pairs plus 4,203 augmented pairs).
 
 ### Data Fields
+
 Both subsets share the same schema:
-- `palembang` (string): The sentence in the Palembang language.
-- `indonesia` (string): The corresponding translation in Indonesian.
+
+- `palembang` (string): the sentence in Palembang.
+- `indonesia` (string): the Indonesian translation.
 
 ### Data Instances
-An example from the dataset:
+
 ```json
 {
   "palembang": "kapan kito pacak betemu lagi?",
@@ -49,35 +51,39 @@ An example from the dataset:
 ## Dataset Creation
 
 ### Source Data
-The foundational data was extracted from the digital dictionary *Kamus Bahasa Palembang-Indonesia* published in 2021 by the Balai Bahasa Provinsi Sumatera Selatan (Agency for Language Development and Cultivation, Ministry of Education, Culture, Research, and Technology, Indonesia).
+
+The sentences come from *Kamus Palembang Indonesia Edisi Keempat* (2021), published by Balai Bahasa Provinsi Sumatera Selatan, Badan Pengembangan dan Pembinaan Bahasa, Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi.
 
 ### Data Processing and Augmentation
-1.  **Extraction and Cleaning**: The raw dictionary PDF was programmatically extracted and parsed into parallel sentences. Extensive cleaning processes normalized text, fixed non-ASCII characters, and removed invalid entries to produce the `original` corpus.
-2.  **Synonym-Based Augmentation**: To overcome the low-resource constraint, the Indonesian translations in the original corpus were augmented using a synonym-replacement approach driven by artificial intelligence. This process expanded the dataset without distorting the source Palembang sentences.
+
+1. **Extraction and cleaning**: the dictionary PDF was extracted into 6,451 raw sentence pairs. Cleaning restored the headwords replaced by a tilde (~), removed OCR noise, truncated rows, and duplicates, and fixed non-ASCII characters, leaving 6,400 pairs.
+2. **Synonym augmentation**: Llama 3.3 70B, accessed through the GroqCloud API, rewrote the Indonesian side of each pair with synonym substitutions while the Palembang sentence stayed unchanged. An automatic filter then kept 4,203 new pairs.
 
 ### Validation
-The generated augmented corpus underwent rigorous evaluation:
-- **Expert Validation**: Evaluated via a stratified random sampling by linguistic experts. The augmentation approach achieved a 95.0% absolute valid rate and a 98.0% usable rate.
-- **Cultural Verification**: Validated under the guidance of the Sultanate of Palembang Darussalam to guarantee cultural and structural authenticity.
+
+Sultan Iskandar Mahmud Badaruddin of the Palembang Darussalam Sultanate, a native Palembang speaker, reviewed a random sample of 100 augmented pairs for meaning and language accuracy. He accepted 95 pairs, marked 3 for revision, and rejected 2. The 95% acceptance rate describes the reviewed sample and does not certify every pair in the corpus.
 
 ## Considerations for Using the Data
 
 ### Social Impact
-This dataset addresses the critical digital divide faced by low-resource regional languages. By providing a publicly available parallel corpus, the dataset facilitates the development of modern NLP applications, NMT models, and preserves the Palembang language from digital extinction.
+
+Regional languages such as Palembang have few public parallel corpora. This dataset gives researchers a starting point for building translation models and other NLP tools for Palembang.
 
 ### Limitations
-- The corpus is primarily derived from dictionary entries, meaning the sentences tend to reflect formal or structured dictionary usage rather than informal, colloquial, or highly localized conversational Palembang.
-- Machine translation models trained on this dataset demonstrate high fluency, but complex idioms may occasionally result in slight semantic shifts, as identified during human evaluations.
+
+- Most sentences are dictionary examples. They lean toward short, structured usage rather than informal conversation.
+- Only 100 augmented pairs were reviewed by a native speaker. The remaining augmented pairs passed the automatic filter only.
+- In the thesis human evaluation, the best model trained on this corpus scored higher on fluency (4.89 of 5) than on adequacy (4.34 of 5), so its translations read naturally more often than they preserve the exact meaning.
 
 ## Citation Information
 
-If you use this dataset in your research, please cite the following work:
+If you use this dataset in your research, please cite:
 
 ```bibtex
-@mastersthesis{binello_nmt_palembang,
-  author  = {M. Rabyndra Janitra Binello},
-  title   = {Development Of Parallel Corpus And Neural Machine Translation Of Palembang–Indonesian Languages Based On Mbart-50},
-  year    = {2024},
-  note    = {Undergraduate Thesis}
+@misc{binello2026nmtpalembang,
+  author       = {M. Rabyndra Janitra Binello},
+  title        = {Neural Machine Translation Bahasa Palembang-Indonesia Berbasis mBART-50},
+  year         = {2026},
+  howpublished = {Undergraduate thesis, Department of Informatics Engineering, Faculty of Computer Science, Universitas Sriwijaya}
 }
 ```

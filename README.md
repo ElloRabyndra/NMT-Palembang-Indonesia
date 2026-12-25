@@ -19,6 +19,43 @@ Exp02 was selected as the final model because it achieved the highest automatic 
 
 ## Research workflow
 
+```text
+Palembang-Indonesian Dictionary (PDF, Balai Bahasa Sumsel, 2021)
+  │
+  │  text extraction
+  ▼
+Raw corpus                 6,451 pairs
+  │
+  │  headword reconstruction, cleaning, non-ASCII fixes
+  ▼
+Clean corpus               6,400 pairs
+  │
+  │  synonym augmentation with Llama 3.3 70B + automatic filter
+  ▼
+Augmented corpus          10,603 pairs
+  │
+  │  native speaker review of 100 samples: 95 accepted, 3 revised, 2 rejected
+  │  80/10/10 split, seed 42; val and test: 640 original pairs each
+  ▼
+┌────────────────┬────────────────┬────────────────┬────────────────┐
+│ Exp01          │ Exp02          │ Exp03          │ Exp04          │
+│ random weights │ pretrained     │ pretrained     │ Exp03 + DLR    │
+│                │ mBART-50       │ + augmentation │ + pl_PL        │
+│ 5,120 train    │ 5,120 train    │ 8,479 train    │ 8,479 train    │
+└────────────────┴────────────────┴────────────────┴────────────────┘
+  │
+  │  Corpus BLEU, Sentence BLEU, BERTScore on the same 640 test pairs
+  ▼
+Exp02 selected            BLEU 36.398, BERTScore F1 0.887
+  │
+  │  blind-test human evaluation of 100 outputs
+  ▼
+Human evaluation          Adequacy 4.34, Fluency 4.89
+  │
+  ▼
+Web application           translation and CSV evaluation with Exp02 and Exp04
+```
+
 1. Extract the text of the Palembang-Indonesian Dictionary (Balai Bahasa Provinsi Sumatera Selatan, 2021) into 6,451 raw sentence pairs.
 2. Clean the data and fix non-ASCII characters, producing 6,400 clean sentence pairs.
 3. Augment the Indonesian side with synonym substitution using Llama 3.3 70B through the GroqCloud API, then filter the output automatically to 4,203 new pairs (10,603 in total).
@@ -32,7 +69,7 @@ Exp02 was selected as the final model because it achieved the highest automatic 
 
 ```text
 NMT-Palembang-Indonesia/
-├── 00_mBart/                  mBART-50 tokenizer modified for the pl_PL language code
+├── 00_mBart/                  Unmodified copy of the Hugging Face mBART-50 tokenizer source, kept for reference
 ├── 01_raw_data/
 │   ├── corpus_paralel_raw.csv Dictionary extraction output (6,451 rows)
 │   ├── broken/                Rows removed during cleaning, grouped by issue type
